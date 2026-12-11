@@ -1,0 +1,1397 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>THAILAND AKTUELL – Erstausgabe Nr. 1 | Freitag, 11. Dezember 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --paper-bg: #f8f5ee;
+      --card-bg: #fdfbf7;
+      --ink: #161616;
+      --ink-muted: #4a4740;
+      --rule: #bfb7a7;
+      --rule-dark: #1f1d1a;
+      --accent: #8b1c22;
+      --gold: #a67c2e;
+      --prompt-bg: #f0ebe0;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      padding: 20px 12px 48px;
+      background-color: #e6e0d3;
+      color: var(--ink);
+      font-family: 'Libre Baskerville', Georgia, 'Times New Roman', serif;
+      font-size: 13.5px;
+      line-height: 1.62;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .newspaper-sheet {
+      max-width: 1260px;
+      margin: 0 auto;
+      background-color: var(--paper-bg);
+      padding: 28px 34px 44px;
+      box-shadow: 0 10px 36px rgba(0, 0, 0, 0.14);
+      border: 1px solid #d5cebe;
+    }
+
+    /* MASTHEAD */
+    .masthead {
+      border-bottom: 4px double var(--rule-dark);
+      padding-bottom: 12px;
+      margin-bottom: 18px;
+    }
+
+    .masthead-top {
+      display: grid;
+      grid-template-columns: 220px 1fr 220px;
+      gap: 16px;
+      align-items: center;
+      padding-bottom: 10px;
+    }
+
+    .ear-box {
+      border: 1px solid var(--rule-dark);
+      padding: 8px 10px;
+      font-family: 'Source Sans 3', Arial, sans-serif;
+      font-size: 11.5px;
+      line-height: 1.38;
+      background: var(--card-bg);
+    }
+
+    .ear-box strong {
+      display: block;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent);
+      font-size: 10.5px;
+      margin-bottom: 3px;
+    }
+
+    .title-block {
+      text-align: center;
+    }
+
+    .title-block .kicker {
+      font-family: 'Source Sans 3', Arial, sans-serif;
+      font-size: 11px;
+      letter-spacing: 0.24em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 700;
+      margin-bottom: 2px;
+    }
+
+    .title-block h1 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: clamp(2.4rem, 5vw, 4.1rem);
+      font-weight: 900;
+      letter-spacing: 0.04em;
+      margin: 0;
+      line-height: 1.02;
+      color: var(--ink);
+    }
+
+    .title-block .subtitle {
+      font-style: italic;
+      font-size: 13px;
+      color: var(--ink-muted);
+      margin-top: 5px;
+    }
+
+    .dateline-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      border-top: 1.5px solid var(--rule-dark);
+      border-bottom: 1px solid var(--rule-dark);
+      padding: 6px 2px;
+      margin-top: 8px;
+      font-family: 'Source Sans 3', Arial, sans-serif;
+      font-size: 12px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    /* NAV BAR */
+    .section-nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 6px 14px;
+      padding: 10px 0 14px;
+      margin-bottom: 18px;
+      border-bottom: 1px solid var(--rule);
+      font-family: 'Source Sans 3', Arial, sans-serif;
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+
+    .section-nav a {
+      color: var(--ink);
+      text-decoration: none;
+      padding: 2px 6px;
+      border-bottom: 2px solid transparent;
+    }
+
+    .section-nav a:hover {
+      color: var(--accent);
+      border-bottom-color: var(--accent);
+    }
+
+    /* EDITORIAL NOTE */
+    .editorial-box {
+      background: var(--card-bg);
+      border-top: 3px solid var(--accent);
+      border-bottom: 1px solid var(--rule-dark);
+      border-left: 1px solid var(--rule);
+      border-right: 1px solid var(--rule);
+      padding: 14px 18px;
+      margin-bottom: 24px;
+      display: grid;
+      grid-template-columns: 185px 1fr;
+      gap: 18px;
+      align-items: center;
+    }
+
+    .editorial-meta {
+      border-right: 1px solid var(--rule);
+      padding-right: 14px;
+      font-family: 'Source Sans 3', Arial, sans-serif;
+    }
+
+    .editorial-meta .badge {
+      display: inline-block;
+      background: var(--accent);
+      color: #fff;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 2px 7px;
+      margin-bottom: 6px;
+    }
+
+    .editorial-meta h2 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 17px;
+      margin: 0 0 4px;
+      line-height: 1.2;
+    }
+
+    .editorial-meta p {
+      margin: 0;
+      font-size: 12px;
+      color: var(--ink-muted);
+    }
+
+    .editorial-text p {
+      margin: 0;
+      font-size: 13px;
+      text-align: justify;
+    }
+
+    /* RUBRIKEN */
+    section.rubrik {
+      margin-top: 30px;
+      padding-top: 12px;
+      border-top: 3px solid var(--rule-dark);
+    }
+
+    .rubrik-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      border-bottom: 1px solid var(--rule-dark);
+      padding-bottom: 6px;
+      margin-bottom: 18px;
+    }
+
+    .rubrik-header h2 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 26px;
+      font-weight: 900;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      margin: 0;
+      color: var(--ink);
+    }
+
+    .rubrik-header .rubrik-tag {
+      font-family: 'Source Sans 3', Arial, sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--accent);
+    }
+
+    /* GRIDS & COLUMNS */
+    .grid-lead {
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 24px;
+      margin-bottom: 22px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+      margin-bottom: 20px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .col-divider-left {
+      border-left: 1px solid var(--rule);
+      padding-left: 22px;
+    }
+
+    article.story {
+      break-inside: avoid;
+    }
+
+    article.story.with-rule {
+      border-right: 1px solid var(--rule);
+      padding-right: 20px;
+    }
+
+    .story-kicker {
+      font-family: 'Source Sans 3', Arial, sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      margin-bottom: 4px;
+    }
+
+    article.story h3 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 20px;
+      line-height: 1.22;
+      font-weight: 700;
+      margin: 0 0 8px;
+      color: var(--ink);
+    }
+
+    article.story.lead h3 {
+      font-size: 30px;
+      line-height: 1.14;
+      margin-bottom: 10px;
+    }
+
+    .story-byline {
+      font-family: 'Source Sans 3', Arial, sans-serif;
+      font-size: 11px;
+      color: var(--ink-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-bottom: 10px;
+      border-bottom: 1px dotted var(--rule);
+      padding-bottom: 4px;
+    }
+
+    .lead-columns {
+      column-count: 2;
+      column-gap: 22px;
+      column-rule: 1px solid var(--rule);
+    }
+
+    article.story p {
+      margin: 0 0 9px;
+      text-align: justify;
+      hyphens: auto;
+    }
+
+    article.story.lead .lead-columns p:first-child::first-letter {
+      float: left;
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 46px;
+      line-height: 0.85;
+      padding-right: 7px;
+      padding-top: 3px;
+      font-weight: 900;
+      color: var(--accent);
+    }
+
+    /* PHOTO PLACEHOLDER & NANO BANANA 3 PROMPT */
+    .photo-block {
+      margin: 12px 0 14px;
+      border: 1px solid var(--rule-dark);
+      background: var(--card-bg);
+      break-inside: avoid;
+    }
+
+    .photo-placeholder {
+      background: repeating-linear-gradient(
+        -45deg,
+        #ece6da,
+        #ece6da 10px,
+        #e4ddd0 10px,
+        #e4ddd0 20px
+      );
+      min-height: 165px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      text-align: center;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .photo-placeholder.tall {
+      min-height: 220px;
+    }
+
+    .photo-placeholder .cam-badge {
+      font-family: 'Source Sans 3', Arial, sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      background: var(--ink);
+      color: #fff;
+      padding: 3px 9px;
+      margin-bottom: 7px;
+    }
+
+    .photo-placeholder .photo-title .photo-caption {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 3px;
+    }
+
+    .photo-caption {
+      font-family: 'Source Sans 3', Arial, sans-serif;
+      font-size: 11.5px;
+      color: var(--ink-muted);
+      padding: 6px 10px;
+      border-bottom: 1px dashed var(--rule);
+    }
+
+    .nano-prompt {
+      background: var(--prompt-bg);
+      padding: 8px 10px;
+      font-family: 'Source Sans 3', monospace, sans-serif;
+      font-size: 11px;
+      line-height: 1.45;
+      color: #2b2720;
+    }
+
+    .nano-prompt strong {
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      font-size: 10.5px;
+    }
+
+    /* MARKETS & FINANCE BOX */
+    .markets-band {
+      margin: 26px 0;
+      border: 2px solid var(--rule-dark);
+      background: var(--card-bg);
+      padding: 16px 20px;
+      break-inside: avoid;
+    }
+
+    .markets-band-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      border-bottom: 2px solid var(--accent);
+      padding-bottom: 6px;
+      margin-bottom: 14px;
+    }
+
+    .markets-band-header h2 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 21px;
+      margin: 0;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .markets-band-header span {
+      font-family: 'Source Sans 3', Arial, sans-serif;
+      font-size: 11.5px;
+      color: var(--ink-muted);
+      font-weight: 600;
+    }
+
+    .markets-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+      font-family: 'Source Sans 3', Arial, sans-serif;
+    }
+
+    .market-col {
+      border-right: 1px solid var(--rule);
+      padding-right: 16px;
+    }
+
+    .market-col:last-child {
+      border-right: none;
+      padding-right: 0;
+    }
+
+    .market-col h4 {
+      margin: 0 0 8px;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      border-bottom: 1px solid var(--rule);
+      padding-bottom: 3px;
+    }
+
+    table.fin-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 12.2px;
+    }
+
+    table.fin-table td {
+      padding: 4px 2px;
+      border-bottom: 1px dotted #d4cdbf;
+    }
+
+    table.fin-table td.num {
+      text-align: right;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .down { color: #a61c1c; }
+    .up { color: #1b6b35; }
+    .flat { color: #555; }
+
+    .markets-note {
+      margin: 10px 0 0;
+      font-family: 'Source Sans 3', Arial, sans-serif;
+      font-size: 11px;
+      color: var(--ink-muted);
+    }
+
+    /* CARTOON BOX */
+    .cartoon-band {
+      margin: 28px 0;
+      border: 2px solid var(--rule-dark);
+      background: #fffdf8;
+      padding: 18px 22px;
+      break-inside: avoid;
+    }
+
+    .cartoon-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      border-bottom: 1.5px solid var(--rule-dark);
+      padding-bottom: 6px;
+      margin-bottom: 14px;
+    }
+
+    .cartoon-header h2 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 22px;
+      margin: 0;
+      text-transform: uppercase;
+    }
+
+    .cartoon-header span {
+      font-family: 'Source Sans 3', Arial, sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+    }
+
+    .cartoon-svg-wrap {
+      background: #faf6eb;
+      border: 1px solid var(--rule-dark);
+      padding: 10px;
+      text-align: center;
+    }
+
+    .cartoon-svg-wrap svg {
+      width: 100%;
+      max-width: 780px;
+      height: auto;
+      display: block;
+      margin: 0 auto;
+    }
+
+    .cartoon-punchline {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-style: italic;
+      font-size: 15.5px;
+      text-align: center;
+      margin: 12px 0 10px;
+      color: var(--ink);
+    }
+
+    /* FOOTER / IMPRESSUM */
+    footer.impressum {
+      margin-top: 38px;
+      padding-top: 14px;
+      border-top: 4px double var(--rule-dark);
+      font-family: 'Source Sans 3', Arial, sans-serif;
+      font-size: 11.5px;
+      color: var(--ink-muted);
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+
+    footer.impressum strong {
+      color: var(--ink);
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 960px) {
+      .masthead-top,
+      .editorial-box,
+      .grid-lead,
+      .grid-3,
+      .grid-2,
+      .markets-grid,
+      footer.impressum {
+        grid-template-columns: 1fr;
+      }
+      .col-divider-left,
+      article.story.with-rule,
+      .market-col,
+      .editorial-meta {
+        border: none;
+        padding: 0;
+      }
+      .lead-columns {
+        column-count: 1;
+      }
+    }
+
+    /* PRINT / PDF OPTIMIZATION */
+    @page {
+      size: A4 portrait;
+      margin: 12mm 11mm;
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+        padding: 0;
+        font-size: 10.5pt;
+        line-height: 1.48;
+      }
+      .newspaper-sheet {
+        max-width: none;
+        box-shadow: none;
+        border: none;
+        padding: 0;
+        background: #ffffff;
+      }
+      .no-print {
+        display: none !important;
+      }
+      .photo-placeholder {
+        min-height: 110px;
+        background: #f3f3f3 !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      section.rubrik {
+        page-break-before: auto;
+      }
+      article.story, .photo-block, .markets-band, .cartoon-band {
+        break-inside: avoid;
+        page-break-inside: avoid;
+      }
+      h2, h3 {
+        break-after: avoid;
+        page-break-after: avoid;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="newspaper-sheet">
+
+    <!-- ZEITUNGSKOPF -->
+    <header class="masthead">
+      <div class="masthead-top">
+        <div class="ear-box">
+          <strong>Wetter-Kompass</strong>
+          Bangkok: 24–34 °C, Gewitter (60 %)<br>
+          Chiang Mai: Kühl, 13–18 °C Berge<br>
+          Süden/Golf: Ab 12.12. Starkregen<br>
+          <em>Kaltfront aus China im Anmarsch</em>
+        </div>
+
+        <div class="title-block">
+          <div class="kicker">Erstausgabe • Das Königreich im Blick</div>
+          <h1>THAILAND AKTUELL</h1>
+          <div class="subtitle">Unabhängige deutschsprachige Tageszeitung für Thailand, Südostasien &amp; die Expat-Welt</div>
+        </div>
+
+        <div class="ear-box">
+          <strong>Ausgabe Nr. 1</strong>
+          Freitag, 11. Dezember 2026<br>
+          Chefredakteur: Stephan Schmidt<br>
+          SET-Index: 1.436,03 (-1,33 %)<br>
+          1 EUR = 36,65–36,71 THB
+        </div>
+      </div>
+
+      <div class="dateline-bar">
+        <span>Bangkok / Pattaya / Phuket / Chiang Mai</span>
+        <span>Freitag, 11. Dezember 2026 • 1. Jahrgang • Nr. 1</span>
+        <span>Chefredaktion: Stephan Schmidt</span>
+        <span>PDF- &amp; Druckoptimiert</span>
+      </div>
+    </header>
+
+    <!-- NAVIGATION (Digital) -->
+    <nav class="section-nav no-print" aria-label="Rubriken">
+      <a href="#ueberregional">Thailand Überregional</a>
+      <a href="#maerkte">Börse &amp; Devisen</a>
+      <a href="#bangkok">Bangkok</a>
+      <a href="#pattaya">Pattaya</a>
+      <a href="#karikatur">Karikatur</a>
+      <a href="#samui">Koh Samui</a>
+      <a href="#chang">Koh Chang</a>
+      <a href="#phuket">Phuket</a>
+      <a href="#chiangmai">Chiang Mai</a>
+      <a href="#isaan">Isaan</a>
+    </nav>
+
+    <!-- GRUSSWORT ZUR ERSTAUSGABE -->
+    <aside class="editorial-box">
+      <div class="editorial-meta">
+        <span class="badge">Erstausgabe Nr. 1</span>
+        <h2>Sawasdee, liebe Leserinnen und Leser!</h2>
+        <p><strong>Stephan Schmidt</strong><br>Chefredakteur</p>
+      </div>
+      <div class="editorial-text">
+        <p>Willkommen zur allerersten Ausgabe von <strong>THAILAND AKTUELL</strong>! Wer das Land des Lächelns kennt, weiß: Zwischen Parlamentsdramen in Bangkok, ausverkauften Mega-Festivals in Pattaya, majestätischen Segelduellen vor Phuket und melonenklauenden Makaken in Bang Saray wird es hier selten langweilig. Genau deshalb gehen wir heute an den Start – mit klarem Blick, sauber recherchierten Fakten, einer Prise wohlwollender Ironie und acht festen Regionalrubriken vom kühlen Norden bis in den tiefen Golf. Ob Sie am Frühstückstisch auf Koh Chang sitzen, im Stau auf der Sukhumvit hängen oder vom winterlichen Deutschland aus Fernweh pflegen: Schön, dass Sie bei unserer Premiere dabei sind. Viel Vergnügen mit der Nr. 1!</p>
+      </div>
+    </aside>
+
+    <!-- ===================================================== -->
+    <!-- RUBRIK 1: THAILAND ÜBERREGIONAL                       -->
+    <!-- ===================================================== -->
+    <section class="rubrik" id="ueberregional">
+      <div class="rubrik-header">
+        <h2>Thailand Überregional</h2>
+        <span class="rubrik-tag">Politik • Wirtschaft • Gesellschaft</span>
+      </div>
+
+      <div class="grid-lead">
+        <!-- Artikel 1.1 (Aufmacher) -->
+        <article class="story lead">
+          <div class="story-kicker">Parlamentarisches Kräftemessen in Bangkok</div>
+          <h3>Anutin übersteht Misstrauensvotum souverän – doch in der Bevölkerung bröckelt der Rückhalt</h3>
+          <div class="story-byline">Von der Polit-Redaktion • Bangkok</div>
+
+          <div class="photo-block">
+		   <img src="main.jpg" style="width:100%; border-radius:4px;">
+            <div class="photo-title" align="center" style="font-weight: bold;">Erleichtertes Lächeln nach dem Votum im Parlament</div>
+            <div class="photo-caption">Nach vier hitzigen Debattentagen sicherte sich Regierungschef Anutin Charnvirakul am Freitag eine deutliche Mehrheit im Abgeordnetenhaus.</div>
+           </div>
+          <div class="lead-columns">
+            <p>Nach vier nervenaufreibenden Debattentagen im Bangkoker Parlament kann Premierminister Anutin Charnvirakul heute Abend erst einmal tief durchatmen. Der Chef der konservativen Bhumjaithai-Partei und 17 weitere Kabinettsmitglieder überstanden am Freitag die getrennten Misstrauensabstimmungen im Abgeordnetenhaus ohne größere Schrammen. Statt einer Zitterpartie wuchs die Rückendeckung im Plenum sogar von ursprünglich 292 auf stattliche 346 Abgeordnete an. Ein entscheidender Faktor war dabei die Klatham-Partei unter Hauptmann Thammanat Prompao, die geschlossen für die angegriffenen Minister stimmte und bereits als heißer Kandidat für einen späteren Koalitionseintritt gehandelt wird.</p>
+            <p>Die Opposition hatte der Regierung seit Montag eine ganze Palette an Vorwürfen um die Ohren gehauen – von Korruption über Machtmissbrauch bis hin zu Misswirtschaft. Ganz spurlos ging das politische Gewitter dennoch nicht an der Koalition vorbei, denn die Zwei-Sitze-Partei United Thai Nation zog unter Verweis auf „unfaire“ Energiepreise und mutmaßliches Fehlverhalten beleidigt den Stecker. Noch unbequemer als die Reden im Plenarsaal dürften für Anutin jedoch die jüngsten Zahlen des unabhängigen Meinungsforschungsinstituts Nida sein. Demnach rutschte seine persönliche Beliebtheit innerhalb von neun Monaten von 29,4 auf magere 13,8 Prozent ab. Politologen der Thammasat-Universität warnen bereits, dass steigende Kraftstoffpreise, Feinstaub und Umweltprobleme das Vertrauen der Wähler schleichend aushöhlen. Die Thailändische Handelskammer unter Dr. Poj Aramwattananont mahnte prompt nach dem Votum, das Kabinett möge nun endlich für wirtschaftliche Kontinuität sorgen und den Bürgern bei den Lebenshaltungskosten spürbar Luft verschaffen. Wer im Parlament gewinnt, muss eben noch lange nicht an der Zapfsäule überzeugen.</p>
+          </div>
+        </article>
+
+        <!-- Artikel 1.2 -->
+        <article class="story col-divider-left">
+          <div class="story-kicker">Cyber-Skandal erschüttert Opposition</div>
+          <h3>Unsichtbarer Mitleser: iPhone von Oppositionsführer Natthaphong fünfmal mit Paragon-Spyware gehackt</h3>
+          <div class="story-byline">Bangkok / Toronto</div>
+          <p>Wer in Thailands Politik noch dachte, ein simples Software-Update schütze vor neugierigen Ohren, wurde gestern unsanft eines Besseren belehrt. Das renommierte kanadische Forschungsinstitut Citizen Lab veröffentlichte einen brisanten Bericht über das Apple iPhone von Oppositionsführer Natthaphong Ruengpanyawut. Demnach wurde das Smartphone des Chefs der progressiven People's Party zwischen Februar und Juni 2026 mindestens fünfmal mit einer neuartigen Spähsoftware der US-geführten Firma Paragon Solutions infiziert. Die ersten Angriffe erfolgten ausgerechnet rund um die Parlamentswahlen im Februar.</p>
+          <p>Besonders perfide: Die Schadsoftware manipulierte Dateien im Betriebssystem so geschickt, dass sie selbst Neustarts und spätere iOS-Updates überlebte. Über Monate hinweg konnten die Angreifer offenbar Anruflisten sowie eigentlich verschlüsselte Nachrichten aus Signal und WhatsApp abgreifen. Aufgeflogen war die digitale Dauerüberwachung erst, nachdem Apple im Oktober entsprechende Warnmeldungen verschickt hatte – auch Ex-Premier und Demokraten-Chef Abhisit Vejjajiva erhielt einen solchen Alarm. Citizen Lab ordnete die Spuren mit hoher Sicherheit demselben Paragon-Werkzeug zu, das bereits 2025 gegen italienische Journalisten eingesetzt worden war. Wer genau den teuren Trojaner in Auftrag gab, blieb bislang offen. Die Regierung von Premierminister Anutin wies jegliche Beteiligung staatlicher thailändischer Stellen umgehend von sich. Für die ohnehin angespannte Vertrauenskultur in Bangkok dürfte der Vorfall dennoch ein herber Rückschlag bleiben.</p>
+        </article>
+      </div>
+
+      <div class="grid-3">
+        <!-- Artikel 1.3 -->
+        <article class="story with-rule">
+          <div class="story-kicker">Dringende Reise- und Jobwarnung</div>
+          <h3>Tödliche Jobfalle: Thais als Söldner nach Russland gelockt – erster Todesfall bestätigt</h3>
+          <div class="story-byline">Bangkok / Moskau</div>
+          <p>Es klingt wie ein zu schönes Versprechen im Internet und endet im Schützengraben: Vizepremier und Außenminister Sihasak Phuangketkeow hat am Freitag im Parlament den ersten Tod eines thailändischen Staatsbürgers im russischen Krieg gegen die Ukraine bestätigt. Der Minister warnte seine Landsleute eindringlich davor, dubiose Stellenangebote aus Russland anzunehmen. Zuvor hatten verzweifelte Familien die Pavena-Stiftung um Hilfe gebeten, weil ihre Angehörigen mit angeblichen Monatsgehältern von bis zu 100.000 Baht gelockt worden waren. Ein Opfer aus der Provinz Buriram war etwa im Februar in dem Glauben abgereist, eine Arbeit in der Landwirtschaft anzutreten.</p>
+          <p>Vor Ort sollen dubiose Vermittler die Arbeiter jedoch gedrängt haben, auf Russisch verfasste Militärverträge zu unterschreiben, bevor man ihnen teils die Pässe abnahm und sie ins Kampfgebiet schickte. Sihasak betonte, dass die fraglichen Angebote nicht direkt von der russischen Regierung stammten, forderte Moskau aber über die Botschaft offiziell zur Aufklärung auf. Wie viele Thais insgesamt in diese perfide Falle getappt sind, versuchen die Konsularabteilung und die Botschaft in Moskau derzeit fieberhaft zu ermitteln. Auch Bürger aus Thailands Nachbarländern stecken laut Außenministerium in derselben Klemme. Sihasaks Rat an alle Jobsuchenden fiel ungewohnt schnörkellos aus: „Am besten erst gar nicht hinfahren.“ Ein Satz, den man in Gold einrahmen sollte.</p>
+        </article>
+
+        <!-- Artikel 1.4 -->
+        <article class="story with-rule">
+          <div class="story-kicker">Königliche Trauerzeremonie</div>
+          <h3>Sonderfeiertag am 16. Dezember: Arbeitsministerium bittet Firmen um Freigabe</h3>
+          <div class="story-byline">Bangkok</div>
+          <p>In der kommenden Woche hält das ganze Königreich inne: Das thailändische Arbeitsministerium hat am Donnerstag und Freitag an Arbeitgeber im ganzen Land appelliert, ihren Beschäftigten am Mittwoch, dem 16. Dezember 2026, freizugeben. Hintergrund ist der Kabinettsbeschluss vom November, diesen Tag offiziell als staatlichen Sonderfeiertag für die königliche Einäscherungszeremonie Ihrer Majestät Königinmutter Sirikit auszurufen. Kanchana Poolkaew, Generaldirektorin der Abteilung für Arbeitsschutz und Wohlfahrt, bat auch Privatunternehmen um Entgegenkommen, damit Angestellte ihre letzte Ehre erweisen können.</p>
+          <p>Für Thailand-Reisende bedeutet das historische Ereignis ebenfalls wichtige Anpassungen im Besichtigungsplan. Wie das Büro des Königlichen Haushalts mitteilte, bleiben der Große Palast und der weltberühmte Tempel des Smaragd-Buddha (Wat Phra Kaew) vom morgigen Samstag, 12. Dezember, bis einschließlich 20. Dezember für alle Touristen geschlossen. Auch der öffentliche Zugang zur Phiman-Rattaya-Thronhalle wird in dieser neuntägigen Vorbereitungs- und Zeremonienphase ausgesetzt. Banken, Behörden und zahlreiche Geschäfte dürften am 16. Dezember landesweit ihre Türen geschlossen halten oder eingeschränkte Öffnungszeiten fahren. Reiseveranstalter empfehlen Urlaubern, Ausflüge rund um die Altstadt von Bangkok rechtzeitig umzuplanen. Außerdem sollten Gäste in der kommenden Woche rund um offizielle Gedenkorte auf besonders respektvolle, zurückhaltende Kleidung achten. Wer am 16. Dezember eine Behördengenehmigung oder Visa-Verlängerung plant, sollte zwingend schon vorher oder erst danach vorsprechen.</p>
+        </article>
+
+        <!-- Artikel 1.5 -->
+        <article class="story">
+          <div class="story-kicker">Wetter, Vapes &amp; Steuerzukunft</div>
+          <h3>Kaltluft aus China bringt Gewitter – und Thailand meldet 370.000 weniger E-Zigaretten-Nutzer</h3>
+          <div class="story-byline">Landesübersicht</div>
+          <p>Wer seinen Regenschirm im Dezember schon im Schrank verstaut hatte, holt ihn heute besser wieder hervor: Die thailändische Wetterbehörde (TMD) gab ihre sechste Unwetterwarnung für den 10. und 11. Dezember heraus. Eine neue Kaltluftfront aus China trifft auf feuchte Ostwinde und sorgt in 34 Provinzen – vom Isaan über den Osten bis nach Bangkok – für Gewitterschauer und teils kräftige Böen. Ab morgen bis zum 15. Dezember verlagert sich der Schwerpunkt dann in den Süden, wo ein erstarkender Nordost-Monsun Sturzfluten auslösen könnte.</p>
+          <p>Zwischen den Regengüssen gibt es aber auch bemerkenswerte Zahlen aus der Gesundheits- und Finanzpolitik. So verzeichnete Thailand einen deutlichen Rückgang um 370.000 E-Zigaretten-Nutzer; rund um Bangkoker Schulen schrumpfte die Zahl illegaler Vape-Läden nach behördlichen Razzien sogar um 95,7 Prozent. Weniger rasant bewegt sich das Finanzministerium bei der viel diskutierten „Negativen Einkommensteuer“ (NIT). Wie aus dem jüngsten Update hervorgeht, steckt das Sozialhilfe-über-Steuererklärung-Modell weiterhin in der Prüfphase – Klarheit über Grenzwerte und Starttermin soll es frühestens 2027 geben. Immerhin für Bahnreisende gibt es feste Daten: Die Staatsbahn SRT überarbeitet ab dem 15. März 2027 die Fahrpläne von 14 Nord- und Nordostzügen, wobei die neuen Tickets bereits ab dem 15. Dezember buchbar sind. Und für Schlagzeilen sorgte noch eine Abschiebung: Ein per Interpol gesuchter indischer Visa-Betrüger wurde nach einem Overstay nach Neu-Delhi überstellt. Thailand bleibt eben ein Land der Gleichzeitigkeiten.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===================================================== -->
+    <!-- FINANZ-, BÖRSEN-, DEVISEN- & ENERGIE-ÜBERSICHT        -->
+    <!-- ===================================================== -->
+    <section class="markets-band" id="maerkte">
+      <div class="markets-band-header">
+        <h2>Märkte, Devisen &amp; Energie</h2>
+        <span>Stand: Freitag, 11. Dezember 2026 • Börsenschluss Bangkok &amp; globale Referenzkurse</span>
+      </div>
+      <div class="markets-grid">
+        <div class="market-col">
+          <h4>Börse Bangkok (SET)</h4>
+          <table class="fin-table">
+            <tr>
+              <td>SET Index (Schluss)</td>
+              <td class="num">1.436,03 Pkt.</td>
+              <td class="num down">-1,33 %</td>
+            </tr>
+            <tr>
+              <td>Veränderung / Punkte</td>
+              <td class="num down">-19,41 Pkt.</td>
+              <td class="num flat">Geschl.</td>
+            </tr>
+            <tr>
+              <td>Handelsvolumen</td>
+              <td class="num">53,80 Mrd. ฿</td>
+              <td class="num flat">Tagesums.</td>
+            </tr>
+            <tr>
+              <td>SET50 Index</td>
+              <td class="num">979,00 Pkt.</td>
+              <td class="num down">-1,26 %</td>
+            </tr>
+            <tr>
+              <td>Marktlage</td>
+              <td colspan="2" class="num flat">Druck durch Tech/Fed</td>
+            </tr>
+          </table>
+        </div>
+
+        <div class="market-col">
+          <h4>Wechselkurse (THB)</h4>
+          <table class="fin-table">
+            <tr>
+              <td>1 Euro (EUR / THB)</td>
+              <td class="num">36,65 – 36,71 ฿</td>
+              <td class="num flat">Mittel</td>
+            </tr>
+            <tr>
+              <td>1 US-Dollar (USD / THB)</td>
+              <td class="num">33,95 – 34,02 ฿</td>
+              <td class="num up">Fester $</td>
+            </tr>
+            <tr>
+              <td>1 Schweizer Franken (CHF)</td>
+              <td class="num">39,20 – 39,45 ฿</td>
+              <td class="num flat">Ankauf</td>
+            </tr>
+            <tr>
+              <td>1 Britisches Pfund (GBP)</td>
+              <td class="num">43,80 – 44,00 ฿</td>
+              <td class="num flat">Ankauf</td>
+            </tr>
+            <tr>
+              <td>1 Austr. Dollar (AUD)</td>
+              <td class="num">21,95 – 22,20 ฿</td>
+              <td class="num flat">Ankauf</td>
+            </tr>
+          </table>
+        </div>
+
+        <div class="market-col">
+          <h4>Energie &amp; Rohstoffe</h4>
+          <table class="fin-table">
+            <tr>
+              <td>Rohöl Brent (Barrel)</td>
+              <td class="num">85,14 USD</td>
+              <td class="num down">-5,59 %</td>
+            </tr>
+            <tr>
+              <td>Rohöl WTI (Barrel)</td>
+              <td class="num">77,33 USD</td>
+              <td class="num down">-5,59 %</td>
+            </tr>
+            <tr>
+              <td>Weltgold (Spot / Unze)</td>
+              <td class="num">3.647,67 USD</td>
+              <td class="num down">-0,96 %</td>
+            </tr>
+            <tr>
+              <td>Thai-Goldbarren 96,5 %</td>
+              <td class="num">60.500 / 60.700 ฿</td>
+              <td class="num flat">je Baht*</td>
+            </tr>
+            <tr>
+              <td>Tankstelle Bangkok (Diesel / G95)</td>
+              <td class="num">32,90 / 38,19 ฿</td>
+              <td class="num flat">pro Liter</td>
+            </tr>
+          </table>
+        </div>
+      </div>
+      <p class="markets-note"><strong>Kurzkommentar:</strong> Der thailändische Leitindex SET rutschte am Freitag unter die wichtige Marke von 1.440 Punkten, belastet durch Abgaben bei Elektronikwerten (u. a. DELTA), Sorgen über verzögerte KI-Rechenzentren und eine straffere Zinspolitik der US-Notenbank Fed. Rohöl sackte nach Entspannungssignalen im Nahen Osten auf ein 15-Wochen-Tief ab, während Dieselpreise global verzögert reagieren. *1 Baht-Gewicht Thai-Gold = 15,244 Gramm (Referenz Gold Traders Association / Hua Seng Heng). Tankstellenpreise: Bangchak-Referenz Bangkok (Dez. 2026).</p>
+    </section>
+
+    <!-- ===================================================== -->
+    <!-- RUBRIK 2: BANGKOK                                     -->
+    <!-- ===================================================== -->
+    <section class="rubrik" id="bangkok">
+      <div class="rubrik-header">
+        <h2>Bangkok</h2>
+        <span class="rubrik-tag">Metropole • Immobilien • Stadtgeschehen</span>
+      </div>
+
+      <div class="grid-lead">
+        <!-- Artikel 2.1 -->
+        <article class="story lead">
+          <div class="story-kicker">Skyline-Revolution an der Phloen Chit Road</div>
+          <h3>170 Milliarden Baht für „TEN Bangkok“: Der Burj-Khalifa-Pionier bringt das erste Armani-Hotel nach Südostasien</h3>
+          <div class="story-byline">Bangkok-Redaktion</div>
+     
+
+				<div class="photo-block">
+				         <img src="bangkok.jpg" style="width:100%; border-radius:4px;">
+                <div class="photo-title" align="center" style="font-weight: bold;">Zwischen BTS Chit Lom und den Wolken</div>
+				            <div class="photo-caption">Auf einem begehrten Kronbesitz-Grundstück an der Phloen Chit Road plant Eagle Hills gemeinsam mit PACE Development ein Fünf-Milliarden-Dollar-Wahrzeichen.</div>
+
+            
+</div>
+          <div class="lead-columns">
+            <p>Wenn Bangkok eines niemals ausgeht, dann sind es ehrgeizige Superlative aus Glas, Stahl und italienischem Marmor. Nun greift ausgerechnet Mohamed Alabbar – der Mann hinter Dubais Burj Khalifa – mit seinem in Abu Dhabi ansässigen Entwickler Eagle Hills nach der thailändischen Hauptstadt. Gemeinsam mit dem lokalen Partner PACE Development präsentierte er diese Woche das Megaprojekt „TEN Bangkok“ im gigantischen Umfang von rund 170 Milliarden Baht, umgerechnet fast fünf Milliarden US-Dollar. Die Krone des Ganzen liegt nicht nur im Budget, sondern auch im Baugrund: Das Crown Property Bureau hat einer verlängerbaren 90-Jahre-Pacht für das über 40.000 Quadratmeter große Filetstück an der Phloen Chit Road nahe BTS Chit Lom bereits zugestimmt.</p>
+            <p>Noch in diesem Monat soll der offizielle Vertrag unterschrieben werden, der Spatenstich ist innerhalb eines Jahres anvisiert. Geplant sind zwei ikonische Wolkenkratzer – Branchenkreise raunen bereits von bis zu 100 Stockwerken – mit Luxusresidenzen, einem Edel-Einkaufszentrum und Südostasiens erstem Giorgio-Armani-Hotel. Wie hoch die Türme exakt in den Bangkoker Himmel ragen dürfen, müssen allerdings erst die thailändischen Behörden absegnen. Alabbar zeigte sich dabei diplomatisch höflich: Man würde zwar gern „wirklich hoch bauen“, aber als Gast in Thailand müsse man schließlich manierlich bleiben. Während die Bodenpreise in Bestlage mittlerweile an der Marke von vier Millionen Baht pro Square Wah kratzen, dürfte „TEN Bangkok“ die ohnehin hitzige Schlacht der Luxus-Malls am Ratchaprasong-Korridor endgültig in neue Sphären katapultieren.</p>
+          </div>
+        </article>
+
+        <!-- Artikel 2.2 -->
+        <article class="story col-divider-left">
+          <div class="story-kicker">Satire am Verfassungstag</div>
+          <h3>„Die Regierung hat Hunger“: Gen-Z-Aktivisten inszenieren spöttische Misstrauensdebatte vor dem Parlament</h3>
+          <div class="story-byline">Dusit, Bangkok</div>
+          <p>Während drinnen im Parlament die Profis mit Zahlen und Vorwürfen fochten, übernahm draußen auf der People's Plaza in Kiak Kai der politische Nachwuchs das Theaterzepter. Am Verfassungstag, dem 10. Dezember, luden die Gruppe „Ramkhamhaeng Liberation“ und ein Netzwerk aus Gen-Z-Aktivisten zu einer satirischen Gegen-Misstrauensdebatte vor den Toren des Parlamentskomplexes ein. Das Motto des achtstündigen Spektakels bis spät in die Nacht ließ an Deutlichkeit nichts zu wünschen übrig: Unter dem Hashtag #อย่าไว้ใจหนู („Trau Nu nicht“) forderten die jungen Redner ein Ende des „blauen Regimes“.</p>
+          <p>Das bissige Wortspiel traf ins Schwarze, denn „Nu“ bedeutet auf Thailändisch sowohl „Ratte“ als auch den allgegenwärtigen Spitznamen von Premierminister Anutin Charnvirakul – und Blau ist die Parteifarbe seiner Bhumjaithai. In scharfzüngigen Reden nahmen die Aktivisten Korruption, Machtspiele und gebrochene Wahlversprechen aufs Korn. Den skurrilsten Höhepunkt hob sich die Truppe jedoch für das Finale der Sitzung auf. Mit todernster Miene verkündete der satirische Parlamentspräsident, die Regierungsbank habe nun leider Hunger bekommen. Prompt ließ sich der selbsternannte Vorsitzende auf einer fahrbaren Krankentrage von seinem Stuhl herabschieben, bevor die Bühne eine fünfminütige Kunstpause einlegte. Ein bühnenreifes Schauspiel, das bewies: Politische Frustration verwandelt sich in Bangkok schneller in schwarze Comedy als ein Tuk-Tuk die Spur wechselt. Ob die Abgeordneten hinter den dicken Parlamentsmauern über die Pointe lachen konnten, blieb allerdings unbestätigt.</p>
+        </article>
+      </div>
+
+      <div class="grid-3">
+        <!-- Artikel 2.3 -->
+        <article class="story with-rule">
+          <div class="story-kicker">Razzia in Bang Na</div>
+          <h3>Telegram-Treff mit „Happy Water“: Polizei sprengt Drogenparty von 16 Vietnamesen in Luxus-Poolvilla</h3>
+          <div class="story-byline">Bang Na</div>
+          <p>Die Einladungen liefen diskret über den Messenger-Dienst Telegram, doch die uneingeladenen Gäste trugen Uniform: Ermittler der Einwanderungspolizei haben gemeinsam mit Kollegen aus Samut Prakan eine exklusive Poolvilla in der Soi La Salle 34 im Bangkoker Bezirk Bang Na gestürmt. Schon seit einiger Zeit hatten Fahnder eine Gruppe in Thailand lebender Vietnamesen im Visier, die verdächtigt wurde, regelmäßig illegale Drogenpartys in gemieteten Anwesen zu organisieren. Als die Beamten beim Zugriff am Dienstag die Villa betraten, war die Feiergesellschaft vollzählig versammelt.</p>
+          <p>Insgesamt neun Frauen und sieben Männer aus Vietnam klickten die Handschellen. Auf den Tischen und in den Räumen fanden die Polizisten ein bedenkliches Party-Sortiment: 33 Gramm Ketamin, 16 Ecstasy-Pillen sowie vier Beutel des berüchtigten Drogencocktails „Happy Water“ nebst Konsumutensilien. Letzteres ist eine lebensgefährliche Mischung aus Flüssigkeiten oder Pulvern, die in Getränke gerührt wird und laut UN-Experten oft eine unberechenbare Kombination aus MDMA, Methamphetamin, Ketamin, Diazepam und Schmerzmitteln enthält. Alle 16 Festgenommenen wurden wegen gemeinsamen illegalen Besitzes von Betäubungsmitteln der Kategorie 1 und psychotroper Substanzen der Kategorie 2 angezeigt. Die Luxus-Mietvilla dürfte damit für die Gruppe vorerst gegen deutlich schlichtere Gemeinschaftsunterkünfte getauscht werden. Für die Einwanderungsbehörden war es der zweite große Party-Schlag innerhalb weniger Tage in der Hauptstadt.</p>
+        </article>
+
+        <!-- Artikel 2.4 -->
+        <article class="story with-rule">
+          <div class="story-kicker">Wasser, Staub &amp; Warteschlangen</div>
+          <h3>Fast 100 Millimeter Regen, Chao-Phraya-Flutwarnung und Anutins kühne Feinstaub-Aussage</h3>
+          <div class="story-byline">Metropolregion</div>
+          <p>Bangkoks Wetter spielt diese Woche das volle Tropen-Orchester in einem einzigen Satz: Erst prasselten schwere Regengüsse auf die Hauptstadt nieder, wobei allein im östlichen Bezirk Nong Chok fast 100 Millimeter Niederschlag gemessen wurden. Zugleich hält die Katastrophenschutzbehörde DDPM ihre Warnung vor hohen Springfluten am Chao Phraya bis zum 17. Dezember aufrecht. Besonders zwischen 8 und 13 Uhr könnten Ufergemeinden ohne feste Dämme in Bangkok sowie sechs umliegenden Zentralprovinzen nasse Füße bekommen.</p>
+          <p>Doch kaum verziehen sich die Wolken, hängt wieder der berüchtigte Wintersmog in der Luft: An gleich 57 Messstationen wurden ungesunde PM2.5-Feinstaubwerte registriert, mit dem Bezirk Bang Khen als traurigem Spitzenreiter. Als Reporter Premierminister Anutin heute Morgen vor dem Parlament auf die dicke Luft ansprachen, lieferte der Regierungschef eine bemerkenswert entspannte Messlatte: Der Staub sei noch längst nicht schlimm genug, um Flugzeuge am Landen zu hindern. Eine Beruhigung, die Asthmatikern am Straßenrand vermutlich nur bedingt weiterhilft. Immerhin am Großflughafen Suvarnabhumi landen die Jets derzeit tatsächlich im Minutentakt – zwischen 80.000 und 100.000 ankommende Passagiere strömen täglich durch die Terminals. Damit der Urlaub nicht schon an der Passkontrolle im Stillstand beginnt, entsendet die Einwanderungspolizei jetzt 57 zusätzliche Beamte an die Schalter. Ein kleines Weihnachtsgeschenk für müde Langstrecken-Passagiere.</p>
+        </article>
+
+        <!-- Artikel 2.5 -->
+        <article class="story">
+          <div class="story-kicker">Stadtleben, Kurioses &amp; Szene</div>
+          <h3>Waran-Kuscheln im Lumphini-Park, Zoff am Wat Arun und Shanghai-Nachtleben im EMSPHERE</h3>
+          <div class="story-byline">Pathum Wan / Sukhumvit</div>
+          <p>Die Wasserwarane im Bangkoker Lumphini-Park sind eigentlich für ihr stoisches Gemüt bekannt – doch was ein ausländischer Tourist jetzt wagte, ließ selbst abgebrühte Park-Jogger staunen. Auf viralen Aufnahmen war zu sehen, wie der Besucher seelenruhig eines der riesigen, bis zu mehrere Meter langen Reptilien knuddelte, als handele es sich um einen etwas schuppigen Golden Retriever. Dabei stehen die „Hia“ genannten Echsen in Thailand unter strengem Artenschutz, und ihr Biss gilt keineswegs als Kuschel-Einladung – wohl aber avancieren sie derzeit dank K-Pop-Hype zum Kultmotiv auf ausverkauften Taschen und Alltagsprodukten.</p>
+          <p>Deutlich unentspannter ging es auf der anderen Flussseite am Wat Arun zu: Ein im Netz geteilter PromptPay-Beleg über 1.300 Baht für einen traditionellen Thai-Kostümverleih wies einen chinesischen Empfängernamen aus. Sofort kochte in sozialen Medien die Debatte hoch, ob ausländische Betreiber ohne Genehmigung ein thailändisches Traditionsgeschäft übernommen haben. Ganz legal und im großen Stil expandiert dagegen China in die Sukhumvit-Nacht: Die EM District Group der Mall Group besiegelte diese Woche eine Allianz mit der Shanghaier Lifestyle-Marke INS LAND, um im EMSPHERE auf 12.000 Quadratmetern ein neues Mega-Nachtleben-Ziel zu errichten. Wer es besinnlicher mag, steuert noch bis Sonntag das Christmas Festival im BITEC BURI an (80 Baht für alle vier Tage, inklusive deutschem Flair und Haustier-Kostümwettbewerb). Und ab dem 15. Dezember gastiert zudem das berühmte Amalfi-Restaurant Conca del Sogno im Shangri-La am Fluss.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===================================================== -->
+    <!-- RUBRIK 3: PATTAYA                                     -->
+    <!-- ===================================================== -->
+    <section class="rubrik" id="pattaya">
+      <div class="rubrik-header">
+        <h2>Pattaya</h2>
+        <span class="rubrik-tag">Ostküste • Festivals • Blaulicht</span>
+      </div>
+
+      <div class="grid-lead">
+        <!-- Artikel 3.1 -->
+        <article class="story lead">
+          <div class="story-kicker">Weltpremiere in Asien</div>
+          <h3>Tomorrowland Thailand zündet den Bass: 150.000 Fans, 170 Container und 6,13 Milliarden Baht</h3>
+          <div class="story-byline">Ost-Pattaya / Wisdom Valley</div>
+
+          <div class="photo-block">
+			<img src="pattaya.jpg" style="width:100%; border-radius:4px;">
+		    <div class="photo-title" align="center" style="font-weight: bold;">„Consciencia“ im Wisdom Valley von Khao Mai Kaew</div>
+            <div class="photo-caption">Seit heute öffnen sich in Bang Lamung die Tore zur ersten vollwertigen Asien-Ausgabe des belgischen Kultfestivals.</div>
+          
+          </div>
+
+          <div class="lead-columns">
+            <p>Jetzt wackelt die Ostküste im 128-BPM-Takt: Heute, am Freitag, den 11. Dezember 2026, öffnet „Tomorrowland Thailand“ im Wisdom Valley in Khao Mai Kaew offiziell seine Pforten. Bis Sonntagabend erwartet die erste vollwertige Asien-Ausgabe des weltberühmten belgischen Elektro-Spektakels rund 150.000 Besucher aus aller Welt – täglich 50.000 Gäste auf einem knapp 96 Hektar (600 Rai) großen Gelände. Alle Tickets waren schon Monate vorab restlos ausverkauft. Mehr als 170 Schiffscontainer voll Bühnentechnik, Lichtanlagen und Dekoration wurden aus Belgien herangeschifft, um auf sieben Bühnen das Motto „Consciencia“ mit über 100 internationalen DJs und thailändischen Kulturelementen zum Leben zu erwecken.</p>
+            <p>Für die lokale Wirtschaft ist der Mega-Rave ein verfrühtes Weihnachtsfest: Analysten und Organisatoren rechnen mit einem wirtschaftlichen Impuls von satten 6,13 Milliarden Baht, wovon Hotels, Restaurants und Fahrdienste in ganz Chonburi kräftig profitieren. Damit die Party friedlich bleibt, fahren Polizei, Bezirk Bang Lamung und Veranstalter ein massives Sicherheitskonzept mit Drogenspürhunden, strengen Kontrollen, Notärzten und 24-Stunden-Zufahrtssperren rund um Khao Mai Kaew auf. Anwohner erhielten spezielle Fahrzeugaufkleber, um überhaupt noch nach Hause zu kommen. Da es vor Ort kein Camping gibt, müssen nach Schluss ab 1 Uhr nachts rund 700 Shuttlebusse die Massen zurück nach Pattaya und Jomtien schleusen. Und wer kein Ticket ergattert hat oder seine Ohren schonen will, kann das Spektakel immerhin gratis im offiziellen YouTube-Livestream verfolgen.</p>
+          </div>
+        </article>
+
+        <!-- Artikel 3.2 -->
+        <article class="story col-divider-left">
+          <div class="story-kicker">Aufregung um Festival-Tarife</div>
+          <h3>„Erstaunliche Preise“: Virales Taxi-Schild vor Tomorrowland verlangt bis zu 4.000 Baht</h3>
+          <div class="story-byline">Pattaya / Khao Mai Kaew</div>
+          <p>Wo 150.000 zahlungskräftige Musikfans zusammenströmen, entdeckt das lokale Transportgewerbe traditionell seine kreativste Preisgestaltung. Ein am Donnerstag auf Facebook geteiltes Foto eines großen „TAXI FARE“-Banners nahe dem Tomorrowland-Gelände löste prompt einen ausgewachsenen Sturm der Entrüstung aus. Selbst der kürzeste Hüpfer zum nahen Mabprachan-See soll laut der Tafel satte 500 Baht kosten. Wer es bis nach Naklua, Nord-Pattaya, zum Terminal 21 oder ins Stadtzentrum schaffen möchte, wird mit 1.200 Baht zur Kasse gebeten.</p>
+          <p>Für die Fahrt zur Walking Street oder nach Süd-Pattaya stehen 1.400 Baht auf dem Plan, Jomtien schlägt mit 1.500 Baht zu Buche, und ein Abstecher ins beschauliche Bang Saray kostet 1.700 Baht. Die Krönung bilden die Flughafentransfers: 3.000 Baht nach Suvarnabhumi und geschmeidige 4.000 Baht bis Don Mueang. Der ursprüngliche Facebook-Nutzer kommentierte das Werk trocken mit „Erstaunliche Preise“, während viele Leser zunächst hofften, das Schild sei bloß eine bösartige KI-Fälschung. Andere Einheimische bestätigten jedoch rasch, das Banner tatsächlich vor Ort gesehen zu haben. Ob die saftigen Festpreise behördlich abgesegnet sind oder freie Festival-Fantasie darstellen, blieb bis heute unklar. Ein Schelm, wer dabei an den alten Satz „Meter kaputt“ denkt.</p>
+        </article>
+      </div>
+
+      <div class="grid-3">
+        <!-- Artikel 3.3 -->
+        <article class="story with-rule">
+          <div class="story-kicker">Internationale Fahndung</div>
+          <h3>Flucht im Condo beendet: Deutscher Kinderpornografie-Straftäter in Bang Lamung gefasst</h3>
+          <div class="story-byline">Bang Lamung</div>
+          <p>Für einen flüchtigen Straftäter aus Deutschland endete der Aufenthalt unter der Sonne Pattayas am Donnerstag abrupt mit Handschellen. Gegen 13 Uhr schlugen Beamte der Einwanderungspolizei Division 3 in einem Condominium im Bereich der Thepprasit Road im Bezirk Bang Lamung zu. Bei dem Festgenommenen handelt es sich um einen 44-jährigen deutschen Staatsbürger, gegen den deutsche und europäische Haftbefehle sowie eine Interpol-Red-Notice vorlagen. Der entscheidende Hinweis war von Verbindungsbeamten der deutschen Polizei gekommen, nachdem der Mann nach Thailand abgetaucht war.</p>
+          <p>Wie Generalmajor Songprote Sirisukha am Freitag erläuterte, war der Mann in seiner Heimat bereits wegen vier Fällen des Besitzes kinderpornografischen Materials zu einer Freiheitsstrafe von einem Jahr und vier Monaten verurteilt worden. Statt die Haft anzutreten, suchte er das Weite. Doch damit nicht genug: In Deutschland laufen gegen den 44-Jährigen zwei weitere Verfahren wegen der Verbreitung entsprechenden Materials, wofür nach deutschem Recht bis zu zehn Jahre Gefängnis drohen. Deutsche Ermittler hatten zudem große Sorge geäußert, der Mann könne während seines Aufenthalts im Königreich erneut straffällig werden. Die thailändische Einwanderungsbehörde entzog ihm umgehend das Visum und prüft nun, ob er auch in Thailand Verbrechen begangen hat, bevor die Auslieferung erfolgt.</p>
+        </article>
+
+        <!-- Artikel 3.4 -->
+        <article class="story with-rule">
+          <div class="story-kicker">Rettungseinsatz &amp; Straßenkriminalität</div>
+          <h3>20 Retter suchen vermissten Nachtschwimmer in Jomtien – Goldketten-Diebin an Beach Road gefasst</h3>
+          <div class="story-byline">Jomtien / Pattaya</div>
+          <p>Dramatische Szenen spielten sich in den frühen Morgenstunden am Jomtien Beach ab: Gegen 4 Uhr morgens rückten mehr als 20 Einsatzkräfte und Taucher der Sawang-Boriboon-Stiftung mit zwei Schlauchbooten vor dem „The Now Hotel“ aus. Ein 56-jähriger Liegestuhlvermieter hatte Alarm geschlagen, nachdem eine Kundin beobachtet hatte, wie gegen 1 Uhr nachts ein oberkörperfreier Mann unbekannter Herkunft ins dunkle Meer spaziert und nicht zurückgekehrt war. Unter den gespannten Blicken zahlreicher Schaulustiger durchkämmten die Retter rund 50 Meter vor der Küste die Wasseroberfläche und den Meeresboden.</p>
+          <p>Die einzige Spur war ein Paar weißer Flip-Flops, das verlassen nahe den Schwimmbojen trieb. Bei schlechter Sicht musste die Suche zunächst unterbrochen und bei Tageslicht fortgesetzt werden; unklar bleibt, ob der Mann ertrank oder unbemerkt an anderer Stelle wieder an Land ging. Deutlich handfester endete derweil ein klassischer Pattaya-Kriminalfall an der Beach Road. Die Stadtpolizei nahm eine 23-jährige Transgender-Verdächtige fest, die vor dem Einkaufszentrum Baywalk einem 64-jährigen indischen Touristen die Goldkette vom Hals gerissen haben soll. Ein weiterer ungebetener Zwischenfall rund um einen ähnlichen Fall hatte erst tags zuvor in den Netzwerken für Kopfschütteln gesorgt. Die Polizei mahnt Urlauber einmal mehr, teuren Schmuck beim nächtlichen Bummel lieber im Hotelsafe zu lassen.</p>
+        </article>
+
+        <!-- Artikel 3.5 -->
+        <article class="story">
+          <div class="story-kicker">Tierische Diebe &amp; Inseldrama</div>
+          <h3>Melonen-Räuber in Bang Saray und Graben-Rettung für Urlauberpaar auf Koh Larn</h3>
+          <div class="story-byline">Sattahip / Koh Larn</div>
+          <p>Während Pattayas Polizei nach Taschendieben fahndet, treibt weiter südlich am beschaulichen Bang Saray Beach eine Bande mit deutlich längerem Schwanz ihr Unwesen. Anwohner warnen Strandbesucher und Bootsbesitzer über soziale Medien vor frechen Affen, die gezielt geparkte Autos und Boote nach Essbarem durchsuchen. Ein herrlich unverfrorenes Beweisfoto zeigt einen der langfingrigen Makaken seelenruhig mitten auf dem Parkplatz sitzend, während er eine erbeutete halbe Wassermelone verspeist. Die Behörden raten dringend, keinerlei Snacks sichtbar im Fahrzeug liegen zu lassen und die Tiere keinesfalls zu füttern – denn aus niedlich wird bei hungrigen Primaten rasch kratzbürstig.</p>
+          <p>Ebenfalls glimpflich, wenn auch deutlich schweißtreibender, verlief am Donnerstag ein Ausflug auf Pattayas Hausinsel Koh Larn. Ein ausländisches Touristenpaar verlor auf einer der berüchtigt steilen Hangstraßen die Kontrolle über seinen Mietroller und landete unsanft im Straßengraben. Nach dem Hilferuf eines lokalen Geschäftsinhabers eilten Gemeindemitarbeiter herbei und hievten das Zweirad gemeinsam mit dem männlichen Urlauber im lila T-Shirt wieder zurück auf den Asphalt. Beide Gäste kamen glücklicherweise mit dem Schrecken davon und blieben unverletzt. Angesichts der aktuellen Hochsaison und überfüllter Mietroller-Stände mahnen die Behörden auf Koh Larn erneut zu vorsichtiger Fahrweise und Rücksichtnahme auf Familien.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===================================================== -->
+    <!-- KARIKATUR DES TAGES                                   -->
+    <!-- ===================================================== -->
+    <section class="cartoon-band" id="karikatur">
+      <div class="cartoon-header">
+        <h2>Karikatur des Tages</h2>
+        <span>Satire • Typisch Thailand</span>
+      </div>
+
+      <div class="cartoon-svg-wrap">
+               <img src="cartoon.jpg" style="width:100%; border-radius:4px;">
+      </div>
+
+      <div class="cartoon-punchline">„Thailand 5G Smart City“ – wo die digitale Zukunft stets unter 482 historischen Telefonkabeln thront und selbst der Makake Gratis-WLAN samt Wassermelone genießt.</div>
+
+    
+    </section>
+
+    <!-- ===================================================== -->
+    <!-- RUBRIK 4: KOH SAMUI                                   -->
+    <!-- ===================================================== -->
+    <section class="rubrik" id="samui">
+      <div class="rubrik-header">
+        <h2>Koh Samui</h2>
+        <span class="rubrik-tag">Golf von Thailand • Infrastruktur • Monsun</span>
+      </div>
+
+      <div class="grid-2">
+        <!-- Artikel 4.1 -->
+        <article class="story with-rule">
+          <div class="story-kicker">Milliardenprojekt im Golf</div>
+          <h3>12,17 Milliarden Baht für Kreuzfahrt-Terminal: Mega-Hafen peilt Eröffnung 2035 an</h3>
+          <div class="story-byline">Koh Samui / Surat Thani</div>
+          <p>Koh Samui träumt weiter im ganz großen Maßstab: Das geplante Kreuzfahrt-Terminal im Wert von 12,17 Milliarden Baht nimmt die nächste Planungsrunde und peilt laut aktuellen Medienberichten vom 10. Dezember nun eine Eröffnung im Jahr 2035 an. Schon seit Jahren wünscht sich die Ferieninsel eine moderne Tiefwasser-Anlegestelle, damit künftig nicht mehr nur kleine Tenderboote die Passagiere der Ozeanriesen an Land schaukeln müssen. Nach dem Konzept des Verkehrsministeriums soll der Hafen in der Provinz Surat Thani große Kreuzfahrtschiffe direkt aufnehmen und bis zu 400.000 Passagiere pro Jahr abfertigen können.</p>
+          <p>Für den Betrieb setzt Bangkok auf eine öffentlich-private Partnerschaft mit einer 30-jährigen Konzession, sodass ein privater Hafenbetreiber das Milliardenbauwerk mitsteuern würde. Bevor allerdings der erste Bagger anrückt, warten noch umfassende Umwelt- und Gesundheitsverträglichkeitsprüfungen auf die Projektplaner. Eine formelle Kabinettsentscheidung wird erst für 2027 erwartet. Auf der Insel selbst weckt der Zeithorizont 2035 gemischte Gefühle: Hoteliers und Einzelhändler reiben sich angesichts zahlungskräftiger Tagesgäste die Hände, während Naturschützer und Langzeit-Expats sorgenvoll auf die ohnehin strapazierten Küstenstraßen und Riffe blicken. Bis der erste Ozeanliner vertäut, bleibt also noch reichlich Zeit für hitzige Debatten bei einem kühlen Kokosnuss-Shake.</p>
+        </article>
+
+        <!-- Artikel 4.2 -->
+        <article class="story">
+          <div class="story-kicker">Fähren, Piers &amp; Wasserflugzeuge</div>
+          <h3>Nathon-Pier wird ab Januar runderneuert – und Koh Phangan wünscht sich zweiten Anleger</h3>
+          <div class="story-byline">Nathon / Koh Phangan</div>
+          <p>Während das große Kreuzfahrt-Terminal noch ein Jahrzehnt in der Zukunft schwebt, geht es an den bestehenden Anlegern deutlich schneller zur Sache. Bereits im Januar 2027 starten die umfassenden Modernisierungsarbeiten an Nathons geschäftigstem Fährpier auf Koh Samui. Die Baumaßnahmen sollen bis August 2027 laufen und den chronisch überlasteten Knotenpunkt fit für die wachsenden Passagierströme machen. Im Anschluss daran ist bereits ein dedizierter Tender-Pier für Kreuzfahrt-Zubringerboote vorgesehen.</p>
+          <p>Auch die Nachbarinsel Koh Phangan will beim Ausbau der maritimen Infrastruktur nicht im Schatten Samuis stehen. Lokale Behörden bemühen sich derzeit aktiv um Haushaltsmittel für die Planung eines zweiten Fähranlegers, um die ständigen Engpässe rund um die Full-Moon-Tage und die Hochsaison zu entschärfen. Parallel dazu zeichnet sich am Himmel über dem Golf von Thailand eine ganz neue Luxus-Anreise ab: Thailand bereitet aktuell erste Demonstrationsflüge für Wasserflugzeuge vor, wobei Koh Samui neben Phuket und Krabi zu den obersten Wunschzielen zählt. Für Urlauber mit gut gefüllter Reisekasse könnte der Weg vom Flughafen direkt in die Resort-Bucht damit bald noch glamouröser werden. Alle übrigen dürfen sich ab Spätsommer immerhin über trockenere Füße und geordnetere Warteschlangen in Nathon freuen.</p>
+        </article>
+      </div>
+
+      <div class="grid-3">
+        <!-- Artikel 4.3 -->
+        <article class="story with-rule">
+          <div class="story-kicker">Wetterwarnung für die Golfinseln</div>
+          <h3>Nordost-Monsun legt nach: Starkregen und hohe Wellen vom 12. bis 15. Dezember erwartet</h3>
+          <div class="story-byline">Chaweng / Bophut</div>
+
+          <div class="photo-block">
+
+               <img src="samui.jpg" style="width:100%; border-radius:4px;">
+              <div class="photo-title" align="center" style="font-weight: bold;">Dramatische Monsunwolken über dem Golf von Thailand</div>
+            
+            <div class="photo-caption">Ab Samstag warnt die Wetterbehörde vor kräftigen Regengüssen und bis zu zwei Meter hohen Wellen rund um Koh Samui.</div>
+        
+          </div>
+
+          <p>Die Regensaison auf Koh Samui verabschiedet sich noch nicht ohne ein letztes Ausrufezeichen: Laut aktueller Warnung der Wetterbehörde TMD verstärkt sich der Nordost-Monsun über dem Golf von Thailand ab dem morgigen Samstag bis einschließlich 15. Dezember. Für die Provinz Surat Thani und die vorgelagerten Inseln Samui, Phangan und Tao bedeutet das kräftige Regenschauer, lokale Sturzflutgefahr und bei Gewittern Wellen von über zwei Metern Höhe.</p>
+          <p>Wie schnell Samuis Straßen unter solchen Güssen in kleine Kanäle verwandelt werden, sitzt vielen Bewohnern noch frisch in den Knochen. Erst Ende November sorgten heftige Wolkenbrüche in Ban Choeng Mon und Phru Chaweng für knietiefes Wasser – inklusive einer viralen Szene, in der ein ausländischer Fahrer durch das Seitenfenster aus seinem halb abgesoffenen Geländewagen klettern musste. Fährreisenden raten Branchenkenner daher, für die nächsten vier Tage flexible Tickets zu wählen und kleine Bootstouren vorsichtshalber zu verschieben. Die gute Nachricht: Meteorologisch neigt sich die feuchte Phase auf der Insel ihrem Ende entgegen, sodass pünktlich zur Weihnachtswoche meist wieder Postkartenwetter einsetzt.</p>
+        </article>
+
+        <!-- Artikel 4.4 -->
+        <article class="story with-rule">
+          <div class="story-kicker">Nationalpark-Opening</div>
+          <h3>Aufatmen für Schnorchler: Ang Thong Marine Park öffnet am 15. Dezember wieder seine Lagunen</h3>
+          <div class="story-byline">Golf von Thailand</div>
+          <p>Nach anderthalb Monaten wohlverdienter Erholungspause für Korallen, Affen und Meeresschildkröten steht auf Koh Samui endlich wieder einer der beliebtesten Tagesausflüge im Kalender. Der Mu Ko Ang Thong National Marine Park bleibt noch bis zum 15. Dezember 2026 für die alljährliche Monsun-Schließung gesperrt, bevor die Ausflugsboote ab Mitte nächster Woche wieder Kurs auf die 42 dramatischen Kalksteininseln nehmen dürfen. In den vergangenen Wochen hatten hohe Wellen und wechselhafte Winde das geschützte Archipel ohnehin fest im Griff.</p>
+          <p>Für die zahlreichen Speedboat- und Segelbetreiber in Bophut und Bangrak bedeutet die Wiedereröffnung den inoffiziellen Startschuss zur Hauptkasse der Wintersaison. Besonders der schweißtreibende Aufstieg zum Aussichtspunkt auf Koh Wua Ta Lap und die smaragdgrüne Binnenlagune Talay Nai auf Koh Mae Ko dürften unmittelbar nach der Freigabe wieder die Instagram-Feeds der Welt dominieren. Nationalpark-Ranger nutzen die letzten ruhigen Tage, um Stege, Bojen und Wanderpfade nach dem Monsun zu überprüfen. Wer gleich in der ersten Woche an Bord will, sollte jedoch die Wetterlage vom 15. Dezember abwarten – die Behörden geben die Ausfahrt erst bei sicherer Seelage frei. Geduld zahlt sich im Paradies bekanntlich fast immer aus.</p>
+        </article>
+
+        <!-- Artikel 4.5 -->
+        <article class="story">
+          <div class="story-kicker">Festtags-Hochsaison &amp; Skandinavien-Boom</div>
+          <h3>SAS-Codeshare bringt Nordeuropäer – und Silvester-Galas sprengen die 14.000-Baht-Marke</h3>
+          <div class="story-byline">Samui Airport / Chaweng</div>
+          <p>Pünktlich zum Anrollen der großen Festtagswelle bekommt Koh Samuis schmucker Garten-Flughafen Rückenwind aus dem hohen Norden. Seit dem 7. Dezember 2026 greift das neue Codeshare-Abkommen zwischen Scandinavian Airlines (SAS) und Bangkok Airways, wodurch Passagiere aus Kopenhagen, Oslo und Stockholm nun auf einem einzigen Ticket unter SK-Flugnummer bequem bis nach Koh Samui durchchecken können. Hoteliers verzeichnen entsprechend prall gefüllte Buchungsbücher für das Zeitfenster vom 20. Dezember bis zum 3. Januar – traditionell die vollste und teuerste Phase des gesamten Jahres.</p>
+          <p>Wer erst jetzt nach einem Strandbungalow für Weihnachten sucht, benötigt entweder großes Glück oder eine äußerst tief sitzende Kreditkarte. In vielen Fünf-Sterne-Resorts gehört an Heiligabend und Silvester zudem das verpflichtende Gala-Dinner zum Übernachtungspreis, das nicht selten 14.000 Baht zuzüglich Steuern und Servicegebühr pro Person verschlingt. Ein besonders schräges Festtags-Highlight lockt derweil am 24. Dezember auf der Nachbarinsel Koh Phangan: Dort fällt die legendäre Full Moon Party am Haad Rin in diesem Jahr exakt auf Heiligabend. „Stille Nacht“ dürfte dort also eher durch wummernde Bässe und leuchtende Neon-Eimer ersetzt werden. Für ruhigere Gemüter bleiben immerhin die stimmungsvollen Strandrestaurants an der Westküste von Lipa Noi.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===================================================== -->
+    <!-- RUBRIK 5: KOH CHANG                                   -->
+    <!-- ===================================================== -->
+    <section class="rubrik" id="chang">
+      <div class="rubrik-header">
+        <h2>Koh Chang</h2>
+        <span class="rubrik-tag">Provinz Trat • Inselboom • Brücke</span>
+      </div>
+
+      <div class="grid-2">
+        <!-- Artikel 5.1 -->
+        <article class="story with-rule">
+          <div class="story-kicker">Traumstart in die Wintersaison</div>
+          <h3>Über 90 Prozent Auslastung: Koh Chang, Koh Kood und Koh Mak kassieren 332 Millionen Baht</h3>
+          <div class="story-byline">Provinz Trat</div>
+          <p>Die Elefanteninsel und ihre beiden kleineren Schwestern im äußersten Osten Thailands platzen zum Saisonstart förmlich aus allen Nähten. Wie die Tourismusbehörde TAT in Trat mitteilte, strömten allein über das vergangene verlängerte Vatertags-Wochenende vom 5. bis 7. Dezember schätzungsweise 35.162 Besucher in die Provinz und ließen rund 332 Millionen Baht in Hotels, Restaurants und bei Fährbetreibern. Auf Koh Chang selbst kletterte die Hotelauslastung auf über 90 Prozent – ein Spitzenwert, der den gesamten Osten auf ein goldenes Weihnachtsgeschäft einstimmt.</p>
+          <p>Auffällig ist dabei die Gästestruktur: Mehr als 70 Prozent der Urlauber stammen derzeit aus dem Ausland, wobei insbesondere deutsche, französische und dänische Sonnenhungrige das Straßenbild an White Sand Beach, Klong Prao und Lonely Beach prägen. Doch auch thailändische Familien entdecken den Roadtrip nach Trat neu, da Inlandsflüge Richtung Phuket oder Samui in dieser Saison schmerzhaft ins Geld gehen. Die örtliche Tourismuswirtschaft zeigt sich euphorisch, mahnt aber gleichzeitig zu frühzeitigen Buchungen für den kommenden Verfassungstags-Brückentag und den Sonderfeiertag am 16. Dezember. Denn wer spontan ohne Reservierung auf der Insel anrollt, könnte sich rasch mit einer schlichten Hängematte begnügen müssen. Für die Gastronomie am Strand ist der volle Dezember nach durchwachsenen Monaten ein echter Befreiungsschlag.</p>
+        </article>
+
+        <!-- Artikel 5.2 -->
+        <article class="story">
+          <div class="story-kicker">Mega-Infrastruktur spaltet die Insel</div>
+          <h3>Maut ab 90 Baht, Eröffnung 2035: Pläne für 18,7-Milliarden-Brücke nach Koh Chang konkretisiert</h3>
+          <div class="story-byline">Laem Ngop / Ban Dan Mai</div>
+
+          <div class="photo-block">
+         
+                         <img src="chang.jpg" style="width:100%; border-radius:4px;">
+               <div class="photo-title" align="center" style="font-weight: bold;">Zwischen Fähridylle und 5,9-Kilometer-Meeresbrücke</div>
+          
+            <div class="photo-caption">Noch schaukeln Autofähren zwischen Laem Ngop und Koh Chang – ab 2035 soll eine mautpflichtige Brücke die Überfahrt ersetzen.</div>
+        
+          </div>
+
+          <p>Wird Koh Chang bald endgültig den Insel-Bonus der gemächlichen Fährüberfahrt verlieren? Anfang Dezember präsentierte die thailändische Autobahnbehörde EXAT unter Gouverneur Surachet Laophulsuk bei einem Investorentreffen konkrete Zahlen zur geplanten Koh-Chang-Meeresbrücke. Das 5,9 Kilometer lange Bauwerk soll das Festland bei Ban Thammachat Lang im Bezirk Laem Ngop direkt mit Ban Dan Mai auf Koh Chang verbinden. Die geschätzten Gesamtkosten belaufen sich auf stolze 18,762 Milliarden Baht; der Baubeginn ist für 2031, die Eröffnung für 2035 vorgesehen.</p>
+          <p>Erstmals liegen nun auch klare Maut-Richtwerte pro Fahrtrichtung auf dem Tisch: 90 Baht für Motorräder, 340 Baht für normale Pkw und 680 Baht für schwerere sechs- bis zehnradige Nutzfahrzeuge. Für die Zufahrten wären insgesamt 65 Grundstücke von Enteignungen betroffen – 42 auf dem Festland und 23 auf der Insel. Während Befürworter von schnellerer medizinischer Notversorgung und dem Ende kilometerlanger Fährstaus schwärmen, reagieren Tourismusvertreter wie der frühere Präsident des Tourismusrats von Trat, Sakkasit Mungsilpa, deutlich vorsichtiger. Eine Brücke müsse wirtschaftlichen Nutzen, Investitionskosten und den Schutz der empfindlichen Insel-Natur sauber gegeneinander abwägen. Unter Expats am Strand herrscht derweil Einigkeit: Ein bisschen Entschleunigung hat Koh Chang bislang noch nie geschadet.</p>
+        </article>
+      </div>
+
+      <div class="grid-3">
+        <!-- Artikel 5.3 -->
+        <article class="story with-rule">
+          <div class="story-kicker">Hochbetrieb an den Piers</div>
+          <h3>Nachfrage verdreifacht: Reedereien schicken größere Boote nach Koh Kood und Koh Mak</h3>
+          <div class="story-byline">Laem Sok / Ao Thammachat</div>
+          <p>Wer in diesen Tagen am Laem-Sok-Pier auf dem Festland von Trat steht, erlebt maritimen Hochbetrieb wie aus dem Lehrbuch. Die Speedboat- und Katamaranbetreiber Boonsiri, Seudamgo und Koh Kood Express fertigten in den Morgenstunden teils mehr als 2.000 Reisende in wenig mehr als einer Stunde Richtung Koh Kood ab – rund 80 Prozent davon internationale Urlauber. Noch rasanter zog das kleine, entschleunigte Paradies Koh Mak an, wo sich die Passagiernachfrage im Vergleich zum Vormonat glatt verdreifachte.</p>
+          <p>Boonsiri reagierte prompt und tauschte auf der Koh-Mak-Route seine kleineren 100-Sitzer gegen geräumige 250-Passagier-Katamarane aus. Auch auf der Hauptstrecke nach Koh Chang läuft das Material am Limit: Koh Chang International Ferry warf alle fünf großen Autofähren gleichzeitig ins Rennen, um den Fahrzeugstrom zu bewältigen. Angesichts der Serie an Feiertagen – vom gestrigen Verfassungstag über den 16. Dezember bis hin zu Weihnachten und Silvester – erinnern Inselkenner an die Ein-Kilometer-Blechlawinen des Vorjahres. Wer mit dem eigenen Pkw übersetzen will, sollte daher früh am Morgen am Pier stehen oder direkt vorab ein Zeitfenster sichern. Wer dagegen gestresst erst mittags anreist, lernt am Anleger zumindest seine Nachbarn im Stau sehr gründlich kennen.</p>
+        </article>
+
+        <!-- Artikel 5.4 -->
+        <article class="story with-rule">
+          <div class="story-kicker">Luftbrücke nach Ostthailand</div>
+          <h3>SAS-Codeshare macht Flughafen Trat direkt aus Nordeuropa buchbar</h3>
+          <div class="story-byline">Flughafen Trat (TDX)</div>
+          <p>Die kleine, von Kokospalmen umrahmte Landebahn des Flughafens Trat (TDX) rückt näher an Europa heran. Seit dem 7. Dezember 2026 profitiert auch das Tor zu Koh Chang unmittelbar von der neuen Codeshare-Partnerschaft zwischen Scandinavian Airlines (SAS) und Bangkok Airways. Reisende aus Kopenhagen und weiteren nordeuropäischen Städten können ihre Flüge nun auf einem durchgehenden Ticket mit Gepäckdurchcheck über Bangkok Suvarnabhumi direkt bis nach Trat buchen.</p>
+          <p>Gerade für skandinavische Winterflüchtlinge – traditionell eine der treuesten Besuchergruppen auf Koh Chang und Koh Mak – fällt damit die lästige Hürde separater Anschlussbuchungen und erneuter Gepäckaufgabe weg. Für den von Bangkok Airways betriebenen Boutique-Flughafen bedeutet die Anbindung eine spürbare Aufwertung im Wettbewerb mit den großen Drehkreuzen im Süden. Lokale Resortbesitzer begrüßen den Schritt als wichtigen Baustein, um neben preissensiblen Rucksackreisenden auch zahlungskräftige Familien und Langzeiturlauber aus Nordeuropa zu halten. Vom Terminal in Trat dauert die Weiterfahrt zum Fähranleger Ao Thammachat schließlich kaum zwanzig Minuten. Schneller gelangt man aus dem skandinavischen Schnee kaum in eine tropische Hängematte.</p>
+        </article>
+
+        <!-- Artikel 5.5 -->
+        <article class="story">
+          <div class="story-kicker">Wetter-Ausblick Ostküste</div>
+          <h3>Kurze Gewitterböen vor dem perfekten Weihnachts-Endspurt auf der Elefanteninsel</h3>
+          <div class="story-byline">White Sand Beach</div>
+          <p>Auch der sonst im Dezember so verwöhnte Osten Thailands bekommt heute einen kurzen Gruß der chinesischen Kaltluftfront ab. Für die Provinz Trat und die vorgelagerte Inselwelt prognostiziert die Wetterbehörde TMD am 11. Dezember vereinzelte Gewitterschauer auf rund 40 Prozent der Fläche sowie auffrischende Böen. Bei Temperaturen zwischen angenehmen 24 Grad in der Nacht und bis zu 35 Grad am Nachmittag können die Wellen in Gewitterzonen vorübergehend auf bis zu zwei Meter ansteigen.</p>
+          <p>Grund zur Urlaubs-Panik besteht allerdings keineswegs, wie erfahrene Inselbewohner beruhigen. Der Dezember zählt auf Koh Chang klimatisch zu den absolut trockensten und sonnigsten Monaten des gesamten Jahres, mit im Schnitt neun bis zehn Sonnenstunden pro Tag und rund 30 Grad Lufttemperatur. Sobald die kurzlebige Störung zum Wochenende abzieht, wartet wieder jene glasklare Sicht unter Wasser, die Taucher rund um das Wrack der HTMS Chang und die Korallenriffe von Koh Rang so schätzen. Einziger kleiner Wermutstropfen für Badegäste: Nach kurzen Schauern sollten Rollerfahrer auf den legendären Serpentinen zwischen White Sand Beach und Kai Bae besonders behutsam bremsen. Denn auf feuchtem Asphalt sind Koh Changs Steigungen bekanntlich noch weniger zu Späßen aufgelegt als sonst.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===================================================== -->
+    <!-- RUBRIK 6: PHUKET                                      -->
+    <!-- ===================================================== -->
+    <section class="rubrik" id="phuket">
+      <div class="rubrik-header">
+        <h2>Phuket</h2>
+        <span class="rubrik-tag">Andamanensee • Regatta • Tourismus</span>
+      </div>
+
+      <div class="grid-lead">
+        <!-- Artikel 6.1 -->
+        <article class="story lead">
+          <div class="story-kicker">38. Phuket King's Cup Regatta</div>
+          <h3>Majestätische Taktik vor Kata Beach: Königin Suthida führt Team Vayu an die Spitze</h3>
+          <div class="story-byline">Kata Beach, Phuket</div>
+
+          <div class="photo-block">
+            <img src="phuket.jpg" style="width:100%; border-radius:4px;">
+               <div class="photo-title" align="center" style="font-weight: bold;">Volle Fahrt in der IRC-Zero-Klasse vor Phuket</div>
+          
+            <div class="photo-caption">Über 150 Yachten und mehr als 1.000 Segler aus über 15 Nationen messen sich noch bis morgen bei Asiens traditionsreichster Regatta.</div>
+         
+          </div>
+
+          <div class="lead-columns">
+            <p>Vor der Traumkulisse von Kata Beach weht in dieser Woche nicht nur eine kräftige Andamanen-Brise, sondern auch königlicher Ehrgeiz. Bei der 38. Ausgabe der traditionsreichen Phuket King's Cup Regatta – mit über 150 Booten und mehr als 1.000 Seglern aus über 15 Nationen noch bis morgen im vollen Gange – greift Ihre Majestät Königin Suthida bereits zum vierten Mal in Folge aktiv ins Geschehen ein. Als Strategin und erfahrene Steuerfrau an Bord der thailändischen Rennyacht THA 72 „Vayu“ liefert sie sich in der Königsklasse IRC Zero ein packendes Duell mit internationaler Spitzenkonkurrenz.</p>
+            <p>Selbst ein technischer Rückschlag konnte den royalen Siegeswillen nicht bremsen: Als im vierten Rennen ein Segel Schaden nahm, bewahrte die Crew kühlen Kopf, Königin Suthida übernahm persönlich das Ruder und navigierte die „Vayu“ mit präziser Windtaktik souverän an die Tabellenspitze. Mit sechs Gesamtpunkten liegt das thailändische Team vor dem morgigen großen Finale zwei Zähler vor der australischen Rivalin „Aftershock“. Doch die Regatta feiert 2026 nicht nur Hochgeschwindigkeit, sondern auch Inklusion: An der Ao Po Grand Marina treten parallel internationale Segler mit Behinderung in der S\V14-Para-Klasse gegeneinander an. Wenn morgen Abend die Pokale verliehen werden, dürfte Phuket wieder einmal bewiesen haben, warum die Insel als unbestrittene Segel-Hauptstadt Südostasiens gilt.</p>
+          </div>
+        </article>
+
+        <!-- Artikel 6.2 -->
+        <article class="story col-divider-left">
+          <div class="story-kicker">Herzerwärmende Suche im Netz</div>
+          <h3>Held auf zwei Rädern: Selbstloser Grab-Fahrer rettet verzweifelter Touristin den Heimflug</h3>
+          <div class="story-byline">Flughafen Phuket</div>
+          <p>Zwischen all den hitzigen Debatten über überteuerte Taxis liefert Phuket heute eine Geschichte, die selbst zynischen Vielreisenden ein Lächeln ins Gesicht zaubert. Seit diesem Freitag sucht eine chinesische Urlauberin über soziale Netzwerke fieberhaft nach einem unbekannten Grab-Motorradtaxifahrer, der ihr vor zwei Tagen den Heimflug rettete. Am Abend des 9. Dezember gegen 19:45 Uhr hatte sie im dichten Abendverkehr die Angst gepackt, ihren Check-in am Flughafen Phuket zu verpassen.</p>
+          <p>Der Fahrer nahm den Auftrag an, schlängelte sich geschickt durch den Stau und setzte die völlig aufgelöste Frau buchstäblich zwei Minuten vor Schließung des Schalters vor dem Terminal ab. Dann kam der Schock: Sie hatte kein thailändisches Bargeld mehr in der Tasche, und der Fahrer verfügte weder über Alipay noch WeChat Pay. Statt zu schimpfen oder auf seinem Geld zu bestehen, winkte der Mann schlicht ab, verzichtete auf den gesamten Fahrpreis und schickte die unter Tränen stehende Reisende mit warmen Worten zum Gate. Sie erwischte ihren Flieger in allerletzter Sekunde. Jetzt hofft sie mithilfe der thailändischen Netzgemeinde, den Namen des ehrlichen Helfers herauszufinden, um sich ordentlich zu bedanken und ihm das geschuldete Geld samt großzügigem Dankeschön zukommen zu lassen. So geht thailändische Gastfreundschaft ohne Hochglanzbroschüre.</p>
+        </article>
+      </div>
+
+      <div class="grid-3">
+        <!-- Artikel 6.3 -->
+        <article class="story with-rule">
+          <div class="story-kicker">Kontrollen &amp; Verkehrswende</div>
+          <h3>10.000 Baht Strafe für illegalen Jetski – und 600 neue Taxis für die Hochsaison</h3>
+          <div class="story-byline">Coral Island / Phuket Town</div>
+          <p>Auf Phuket bläst illegalen Anbietern auf dem Wasser wie an Land derzeit ein rauer Wind ins Gesicht. Nach Hinweisen aus sozialen Medien spürten Behörden diese Woche einen 33-jährigen Russen auf, der nahe Koh He (Coral Island) ohne Zulassung mit einem unregistrierten Jetski unterwegs war. Ihm droht nun eine Geldstrafe von bis zu 10.000 Baht. Der Fall ist Teil einer groß angelegten Kontrolloffensive der Inselbehörden, die aktuell mehr als 3.000 Jetskis sowie zahlreiche Hotels und mutmaßlich nicht lizenzierte Betriebe auf Herz und Nieren prüfen.</p>
+          <p>Gleichzeitig arbeitet die Verkehrsbehörde Phuket Land Transport Office (PLTO) daran, eines der ältesten Reizthemen der Insel zu entschärfen: den notorischen Mangel an regulierten Taxis zu fairen Preisen. Pünktlich zur prall gefüllten Wintersaison gibt das Amt 600 neue Lizenzen frei – darunter 400 klassische Taxameter-Taxis, deren Registrierung bereits Ende November anlief, sowie 200 App-basierte Fahrzeuge, die ab dem 18. Dezember zugelassen werden. Auch der Flughafen Phuket zieht die Zügel an und ruft Reisende wegen extremer Auslastung dazu auf, mindestens drei Stunden vor Abflug im Terminal zu erscheinen. Wer beides kombiniert – mehr legale Taxis und frühere Abfahrt –, kommt vielleicht sogar entspannt ohne Nervenzusammenbruch ans Gate.</p>
+        </article>
+
+        <!-- Artikel 6.4 -->
+        <article class="story with-rule">
+          <div class="story-kicker">Ansturm aus Luft &amp; See</div>
+          <h3>SAS startet Nonstop-Flüge ab Kopenhagen – plus 18.000 Kreuzfahrtgäste aus Malaysia</h3>
+          <div class="story-byline">Andamanenküste</div>
+          <p>Phukets internationale Anbindung schaltet in diesen Tagen auf Turbo: Am Mittwoch nahm Scandinavian Airlines (SAS) erstmals ihre neuen Nonstop-Flüge direkt von Kopenhagen nach Phuket und ins benachbarte Krabi auf. Nach einem starken Jahr 2026 mit deutlich wachsenden Besucherzahlen aus Dänemark, Schweden und Norwegen dürfte die direkte Winterbrücke den Hotels an Bang Tao, Kamala und Kata bis ins Frühjahr hinein glänzende Auslastungen sichern. Parallel läuft auch das neue SAS-Codeshare-Netz mit Bangkok Airways auf Hochtouren.</p>
+          <p>Und als ob die vollen Flughafenterminals nicht genügten, sorgt auch der Seeweg für mächtigen Nachschub an kauffreudigen Gästen. Zwischen dem 30. November und dem 22. Dezember legen insgesamt neun Charter-Kreuzfahrten aus dem malaysischen Port Klang an der thailändischen Andamanenküste an. Über 18.000 Passagiere strömen dabei für Tagesausflüge an Land, um Altstadt-Cafés, Strandclubs und Souvenirmärkte in Phuket und Krabi zu erkunden. Souvenirhändler und lokale Tourguides feiern das vorweihnachtliche Umsatzplus, während Berufspendler am berüchtigten Patong Hill wohl ein kleines Stoßgebet gen Himmel schicken. Eins ist sicher: Einsam wird es im Dezember 2026 auf Phuket nirgends.</p>
+        </article>
+
+        <!-- Artikel 6.5 -->
+        <article class="story">
+          <div class="story-kicker">Immobilien-Rausch &amp; Kulturstolz</div>
+          <h3>Fünf Tage Schlange für Patong-Condos – und Staatspreis für Phukets Rockstar „Nene Royal“</h3>
+          <div class="story-byline">Patong / Phuket</div>
+          <p>Dass Phukets Immobilienmarkt auch Ende 2026 noch vor Energie sprüht, bewies diese Woche der Verkaufsstart des Projekts „BRISA Patong“ von Großentwickler Sansiri direkt hinter dem Einkaufszentrum Jungceylon. Um für ihre Kunden die begehrtesten Einheiten zu sichern, harrten engagierte Makler-Helfer vor Ort unglaubliche fünf Tage lang in der Warteschlange aus. Das Ergebnis gab den Strategen recht: Bereits am ersten Verkaufstag waren satte 80 Prozent der insgesamt 389 Eigentumswohnungen vergriffen – bei Preisen von rund vier bis fünf Millionen Baht für eine Ein-Zimmer-Freehold-Einheit.</p>
+          <p>Doch Phuket macht dieser Tage nicht nur mit Betongold, sondern auch mit musikalischer Weltklasse von sich reden. Das thailändische Außenministerium gab bekannt, dass die auf Phuket geborene und aufgewachsene Musikerin „Nene Royal“ – Gewinnerin der US-Kultshow „America's Got Talent“ – am 18. Dezember in Bangkok mit dem prestigeträchtigen Public Diplomacy Award geehrt wird. Gemeinsam mit Golf-Superstar Jeeno Thitikul erhält sie die Auszeichnung für ihren Beitrag zum positiven Bild Thailands in der Welt. Auf der Insel ist man mächtig stolz auf das lokale Ausnahmetalent – ein willkommener Beweis, dass Phuket weit mehr zu bieten hat als Sonnenliegen und Immobilienprospekte.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===================================================== -->
+    <!-- RUBRIK 7: CHIANG MAI                                  -->
+    <!-- ===================================================== -->
+    <section class="rubrik" id="chiangmai">
+      <div class="rubrik-header">
+        <h2>Chiang Mai</h2>
+        <span class="rubrik-tag">Nordthailand • Kultur • Sternenhimmel</span>
+      </div>
+
+      <div class="grid-2">
+        <!-- Artikel 7.1 -->
+        <article class="story with-rule">
+          <div class="story-kicker">Schlag gegen Online-Kriminalität</div>
+          <h3>Razzia in Doi Saket und San Sai: Polizei hebt Callcenter-Betrugsnetzwerk aus – 18 Festnahmen</h3>
+          <div class="story-byline">Chiang Mai</div>
+          <p>Hinter unscheinbaren Gartenmauern in friedlichen Vororten von Chiang Mai lief offenbar ein handfestes digitales Betrugsgeschäft. Nach vertraulichen Hinweisen über die Bürger-Hotline 1178 schlug die Einwanderungspolizei von Chiang Mai in einer koordinierten Razzia an drei gemieteten Wohnhäusern in den Bezirken Doi Saket und San Sai zu. Beim Betreten der Anwesen erwischten die Fahnder eine internationale Gruppe auf frischer Tat an ihren Bildschirmen. Insgesamt klickten bei 18 Verdächtigen aus China, Vietnam und Myanmar die Handschellen.</p>
+          <p>In den zu improvisierten Büros umfunktionierten Wohnzimmern beschlagnahmten die Beamten mehr als 70 Computer, Smartphones und Telekommunikationsgeräte. Den Festgenommenen wird vorgeworfen, einem organisierten Callcenter-Betrugsring anzugehören, der Opfer im In- und Ausland um ihre Ersparnisse bringen sollte. Die Ermittler werten derzeit Chatverläufe, Finanzströme und Drahtzieher im Hintergrund aus und prüfen zudem, wie die Vermieter der drei Häuser in das Geflecht eingebunden waren. Die Behörden in Chiang Mai lobten ausdrücklich die Wachsamkeit der Nachbarn – denn ungewöhnlich viele junge Bewohner, die wochenlang hinter zugezogenen Vorhängen nie das Haus verlassen, sind im Norden mittlerweile ein verlässliches Warnsignal. Der Kampf gegen die grenzüberschreitende Scam-Industrie bleibt auch in der Rose des Nordens ganz oben auf der Prioritätenliste.</p>
+        </article>
+
+        <!-- Artikel 7.2 -->
+        <article class="story">
+          <div class="story-kicker">730 Jahre Rose des Nordens</div>
+          <h3>Tulpen, Flyboards und Design: „Charming Chiang Mai Flower Festival“ verzaubert Tausende</h3>
+          <div class="story-byline">Chiang Mai PAO Park</div>
+
+          <div class="photo-block">
+
+                           <img src="changmai.jpg" style="width:100%; border-radius:4px;">
+               <div class="photo-title" align="center" style="font-weight: bold;">Leuchtende Winterblüten im PAO Public Park</div>
+          
+            <div class="photo-caption">Noch bis zum 3. Januar 2027 feiert Chiang Mai sein 730-jähriges Bestehen mit einem 38-tägigen Blumen- und Lichtspektakel bei freiem Eintritt.</div>
+       
+          </div>
+
+          <p>Wenn es in Chiang Mai im Dezember herrlich frisch wird, verwandelt sich der PAO Public Park in ein wahres Botanik-Wunderland. Noch bis zum 3. Januar 2027 zelebriert die Stadt dort ihr 38-tägiges „Charming Chiang Mai Flower Festival“, das in diesem Jahr ganz im Zeichen des stolzen 730. Stadtjubiläums steht. Zwischen 7:30 Uhr morgens und 23 Uhr nachts flanieren Besucher – bei komplett freiem Eintritt – durch prachtvolle Beete aus Wintertulpen, Hortensien und leuchtenden Nachtgärten. Viermal täglich sorgen zudem spektakuläre Wasserleinwand-Projektionen für offene Münder.</p>
+          <p>Noch bis morgen Abend (12. Dezember) heben außerdem waghalsige Flyboard-Akrobaten über dem See zu beleuchteten Flugshows ab. Wer nach so viel Blütenpracht Lust auf zeitgenössische Kreativität hat, muss sich beeilen: Nur noch bis Sonntag, den 13. Dezember, läuft in den Altstadt-Vierteln Klang Wiang, Chang Moi und Sanpakoi die 12. Chiang Mai Design Week unter dem Motto „Local Thunders, Global Transformation“. Handwerkskunst aus Lanna trifft dort auf nachhaltige Architektur, Pop-up-Märkte und Live-Musik. Kaum eine andere Woche im Jahr zeigt Chiang Mai so charmant, entspannt und facettenreich wie dieses zweite Dezemberwochenende.</p>
+        </article>
+      </div>
+
+      <div class="grid-3">
+        <!-- Artikel 7.3 -->
+        <article class="story with-rule">
+          <div class="story-kicker">Sternschnuppen-Spektakel</div>
+          <h3>Bis zu 150 Meteore pro Stunde: Chiang Dao wird am Sonntag zum Zentrum der Geminiden</h3>
+          <div class="story-byline">Chiang Dao</div>
+          <p>Wer in diesem Jahr noch einen ganz großen Wunsch frei hat, sollte sich am Sonntagabend, dem 13. Dezember, eine warme Decke schnappen und Richtung Norden blicken. Das Nationale Astronomie-Forschungsinstitut Thailands (NARIT) veranstaltet gemeinsam mit der Tourismusbehörde TAT kostenlose Beobachtungsnächte für den gewaltigen Geminiden-Meteorschauer. In den Nächten vom 13. auf den 14. und 15. Dezember erwarten Astronomen auf dem Höhepunkt zwischen 120 und 150 leuchtende Sternschnuppen pro Stunde – ein himmlisches Feuerwerk, das bei klarem Winterhimmel mit bloßem Auge sichtbar ist.</p>
+          <p>Besonders stimmungsvoll wird es beim Event „Lights Off, Sky Open“ am Chiang Dao Farmstay vor der imposanten Kulisse des Doi Luang Chiang Dao. Teleskope, fachkundige Himmelsführungen und entspannte Nachtpicknicks unter minimaler Lichtverschmutzung stehen auf dem Programm. Hinter dem Angebot steckt eine ehrgeizige Strategie der „Amazing Dark Sky“-Initiative: Chiang Mai will sich als Thailands unangefochtene Astronomie-Hauptstadt etablieren und neue, nachhaltige Reisegruppen jenseits klassischer Tempel-Touren anziehen. Voraussetzung für das Sternenglück bleibt natürlich ein wolkenfreier Himmel – doch pünktlich zum Sonntagabend dürften die Schauer der Kaltfront durchgezogen sein.</p>
+        </article>
+
+        <!-- Artikel 7.4 -->
+        <article class="story with-rule">
+          <div class="story-kicker">Schiene kontra Flugzeug</div>
+          <h3>Neue SRT-Zugfahrpläne in den Norden – und Dauerärger über teure Inlandsflüge</h3>
+          <div class="story-byline">Bahnhof Chiang Mai / Bangkok</div>
+          <p>Eisenbahn-Romantiker und preisbewusste Nordthailand-Reisende sollten sich den kommenden Dienstag, den 15. Dezember, dick im Kalender anstreichen. Ab 8:30 Uhr startet die thailändische Staatsbahn (SRT) den Vorverkauf für die angepassten Fahrpläne von insgesamt 14 Nord- und Nordost-Verbindungen, die ab dem 15. März 2027 in Kraft treten. Betroffen sind auch die legendären Prestige-Verbindungen zwischen Bangkoks Hauptbahnhof Krung Thep Aphiwat und Chiang Mai – darunter die schnellen Inthanon-Spezialexpresse 7 und 8 sowie die beliebten Nachtzüge 51 und 52.</p>
+          <p>Hinter dem anhaltenden Run auf die Schlafwagen-Abteile steckt nicht nur Nostalgie, sondern auch der wachsende Frust über saftige Flugticketpreise auf der Rennstrecke Bangkok–Chiang Mai. Erst kürzlich hatte sogar Ex-Premier Thaksin Shinawatra öffentlich über die happigen Inlandsflugtarife in seine Heimatprovinz geschimpft, und Behörden nehmen verstärkt ausländische Buchungsportale wegen Preisobergrenzen ins Visier. Während die Airlines auf knappe Flugzeugflotten und hohe Kerosinkosten verweisen, erleben die klimatisierten Nachtzüge ein echtes Comeback. Mit der rechtzeitigen Fahrplan-Justierung will die SRT Pünktlichkeit und Umsteigebeziehungen verbessern – denn niemand startet seinen Chiang-Mai-Urlaub gern mit drei Stunden Verspätung im Speisewagen.</p>
+        </article>
+
+        <!-- Artikel 7.5 -->
+        <article class="story">
+          <div class="story-kicker">Bergluft, Wandern &amp; Umwelt</div>
+          <h3>Kühle 13 Grad in den Bergen, Gratistour in Hang Dong – und Sorge um den Kok River</h3>
+          <div class="story-byline">Hang Dong / Nordthailand</div>
+          <p>Im Norden darf endlich wieder der leichte Pullover aus dem Schrank geholt werden: Die frische Kaltluftmasse aus China sorgt in Chiang Mai und den umliegenden Provinzen für kühle, nebelverhangene Morgenstunden und knackige Bergtemperaturen von 13 bis 18 Grad Celsius. Vereinzelte Gewitterböen zum Wochenausklang waschen zudem kurzzeitig die Luft frei und schaffen ideale Bedingungen für das Outdoor-Wochenende. Perfekt passt da die Einladung der lokalen Community „Retro Recess“ am morgigen Samstag, dem 12. Dezember.</p>
+          <p>Ab 8 Uhr früh startet eine kostenlose, sieben Kilometer lange Gruppenwanderung mit 350 Höhenmetern im Bezirk Hang Dong – Ziel ist der spektakuläre, ganz in Weiß schimmernde Lanna-Metalltempel Wat Phra That Si Mueang Pong hoch über dem Tal. Weniger idyllisch bleibt allerdings ein ernstes Umweltthema, das den Norden dieser Tage tief beunruhigt und auch in der Parlamentsdebatte zur Sprache kam: die zunehmende Belastung des Kok River durch Bergbauaktivitäten jenseits der Grenze in Myanmar. Umweltschützer und Anwohner fordern von Bangkok entschiedeneres diplomatisches Handeln zum Schutz der nordthailändischen Lebensadern. Denn was nützt die schönste Bergluft, wenn in den Flüssen die Schadstoffe fließen?</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===================================================== -->
+    <!-- RUBRIK 8: ISAAN                                       -->
+    <!-- ===================================================== -->
+    <section class="rubrik" id="isaan">
+      <div class="rubrik-header">
+        <h2>Isaan</h2>
+        <span class="rubrik-tag">Nordosten • Korat • Buriram • Udon Thani</span>
+      </div>
+
+      <div class="grid-lead">
+        <!-- Artikel 8.1 -->
+        <article class="story lead">
+          <div class="story-kicker">Skandal um Militär-Treibstoff in Korat</div>
+          <h3>Kerosin-Klau auf F-16-Stützpunkt Wing 1: Luftwaffe gesteht zwei Diebstähle ein</h3>
+          <div class="story-byline">Nakhon Ratchasima / Buriram</div>
+          <div class="lead-columns">
+            <p>Eine der pikantesten Episoden der dieswöchigen Misstrauensdebatte nahm ihren Ausgang mitten im Isaan – genauer gesagt auf dem traditionsreichen Luftwaffenstützpunkt Wing 1 in Nakhon Ratchasima (Korat), Heimat thailändischer F-16-Kampfjets. Der Oppositionsabgeordnete Ekkarach Udomamnuay von der People's Party warf einem organisierten Netzwerk vor, systematisch Diesel und Flugbenzin vom Militärgelände abgezweigt und weiterverkauft zu haben. Für besondere Brisanz sorgte seine Behauptung, eine Spur führe bis zu einem angeblich geheimen Haus im Bezirk Prakhon Chai in der Nachbarprovinz Buriram.</p>
+            <p>Verteidigungsminister Generalleutnant Adul Boonthamcharoen wies jede Verwicklung entschieden zurück und stellte klar, bei der genannten Adresse handele es sich keineswegs um ein geheimes Versteck, sondern schlicht um das private Wohnhaus seiner Ehefrau. Heute, am Freitag, meldete sich nun die Königlich Thailändische Luftwaffe (RTAF) offiziell zu Wort und bestätigte zumindest den Kern der Diebstahlsgeschichte: Ende 2024 habe es auf dem Stützpunkt in Korat tatsächlich zwei aufgedeckte Fälle von Treibstoffdiebstahl durch Militärangehörige gegeben. Gleichzeitig betonten die Luftwaffen-Sprecher, man habe beide Fälle konsequent verfolgt und keinerlei Fehlverhalten von Vorgesetzten vertuscht. Ganz verhallt ist das Misstrauen damit freilich nicht – denn wie Flugbenzin unbemerkt von einer hochgesicherten F-16-Basis verschwinden konnte, bleibt im Isaan wie in Bangkok das Gesprächsthema Nummer eins.</p>
+          </div>
+        </article>
+
+        <!-- Artikel 8.2 -->
+        <article class="story col-divider-left">
+          <div class="story-kicker">Tragischer Todesfall in Korat</div>
+          <h3>Nach Routine-Massage kollabiert: 29-Jähriger stirbt an unerkannter Herzkrankheit</h3>
+          <div class="story-byline">Mueang Nakhon Ratchasima</div>
+          <p>Tiefe Bestürzung herrscht in Nakhon Ratchasima nach dem plötzlichen Tod eines erst 29 Jahre alten Mannes im Anschluss an eine ganz gewöhnliche Thai-Massage. Der junge Mann, liebevoll „Donut“ genannt, hatte nach einem Badmintonspiel über leichte Schmerzen im Arm geklagt und ein Massagestudio im Stadtbezirk Mueang aufgesucht. Wie Zeugen berichteten, schien während der Behandlung zunächst alles normal zu verlaufen – doch kurz vor Ende der Sitzung brach er plötzlich bewusstlos zusammen.</p>
+          <p>Rettungskräfte eilten zwar rasch herbei und brachten ihn ins Maharat Nakhon Ratchasima Hospital, doch die Ärzte konnten sein Leben nicht mehr retten. Die anschließende medizinische Untersuchung brachte eine erschütternde Ursache ans Licht: Der 29-Jährige litt an einer zuvor völlig unentdeckten koronaren Herzkrankheit, bei der selbst ein leichter Schmerz im Arm ein tückisches Warnsignal gewesen sein könnte. Die zutiefst erschütterte Masseurin erklärte unter Tränen, sie wolle sich als buddhistische Nonne ordinieren lassen, um religiöse Verdienste für den Verstorbenen zu sammeln. Die trauernde Familie erhob keinen Hass, appellierte jedoch eindringlich an alle Studios und Kunden, vor jeder Behandlung gründliche Gesundheitsabfragen vorzunehmen. Gerade bei unerklärlichen Brust- oder Armschmerzen gehört man eben in die Klinik – und nicht auf die Massagematte.</p>
+        </article>
+      </div>
+
+      <div class="grid-3">
+        <!-- Artikel 8.3 -->
+        <article class="story with-rule">
+          <div class="story-kicker">Motorsport-Milliarden im Streit</div>
+          <h3>3,99 Milliarden Baht für MotoGP in Buriram: Minister verteidigt Fünf-Jahres-Deal</h3>
+          <div class="story-byline">Buriram / Bangkok</div>
+          <p>Wenn auf dem Chang International Circuit in Buriram die Motoren der MotoGP aufheulen, jubeln Motorsportfans im ganzen Nordosten – im Parlament hingegen flogen diese Woche die politischen Funken. Die Opposition kritisierte die Verlängerung des thailändischen MotoGP-Vertrags für die Jahre 2027 bis 2031 mit einem staatlichen Budgetrahmen von bis zu 3,99 Milliarden Baht (rund 123 Millionen US-Dollar) als unverhältnismäßig und witterte angesichts von Buriram als Hochburg der Bhumjaithai-Partei regionale Begünstigung.</p>
+          <p>Tourismus- und Sportminister Surasak Phancharoenworakul hielt am Freitag energisch dagegen und rechnete den Kritikern die Wirtschaftlichkeit vor. Über die fünfjährige Laufzeit erwarte Thailand einen volkswirtschaftlichen Gesamtnutzen von gewaltigen 25 bis 30 Milliarden Baht durch Tourismus, weltweite TV-Präsenz, Hotels und Gastronomie. Allein das zurückliegende MotoGP-Wochenende 2026 in Buriram habe innerhalb von drei Tagen 5,139 Milliarden Baht in die Kassen gespült. Zudem sei der neue Vertrag keineswegs blind verlängert, sondern knallhart auf das Preis-Leistungs-Verhältnis geprüft worden. Für Burirams Hoteliers und Garküchen bedeutet der Deal jedenfalls fünf weitere Jahre garantierte Ausnahmezustände – inklusive jener Ohrstöpsel, die im Umkreis von drei Kilometern zur Rennstrecke ohnehin Pflicht sind.</p>
+        </article>
+
+        <!-- Artikel 8.4 -->
+        <article class="story with-rule">
+          <div class="story-kicker">Garten-Weltausstellung im Nordosten</div>
+          <h3>Über eine Million Pflanzen und Maskottchen „Wapi“: Udon Thani Expo blüht auf</h3>
+          <div class="story-byline">Udon Thani</div>
+
+          <div class="photo-block">
+
+                            <img src="isaan.jpg" style="width:100%; border-radius:4px;">
+              <div class="photo-title" align="center" style="font-weight: bold;">Nong-Dae-Feuchtgebiet in voller Blütenpracht</div>
+         
+            <div class="photo-caption">Noch bis zum 14. März 2027 lädt die Udon Thani World Horticultural Expo 2026 in 32 internationale und über 50 Themengärten ein.</div>
+          
+          </div>
+
+          <p>Udon Thani zeigt sich diesen Winter von seiner farbenprächtigsten Seite: Auf dem weitläufigen, 165 Hektar großen Areal des Nong-Dae-Feuchtgebiets läuft derzeit die „Udon Thani World Horticultural Expo 2026“ auf Hochtouren. Noch bis zum 14. März 2027 können Besucher dort über eine Million Pflanzen, 32 internationale Schaugärten aus 17 Ländern sowie mehr als 50 kreative Themengärten erkunden. Besonderer Publikumsliebling für Fotos ist das zehn Meter hohe, auf dem Wasser schwimmende Maskottchen „Wapi“.</p>
+          <p>Zwischen modernen Umwelt-Pavillons präsentiert ein liebevoll gestaltetes Isaan-Dorf regionale Webkunst, Kulinarik und Musik des Nordostens. Nach anfänglicher Kritik an einzelnen noch unfertigen Bereichen zum Start haben die Organisatoren spürbar nachgebessert, sodass das Gelände jetzt seinen vollen Glanz entfaltet. Auch die Eintrittspreise bleiben familienfreundlich: Erwachsene zahlen 199 Baht, während Kinder bis 15 Jahre und Senioren ab 60 Jahren komplett kostenlos hineinspazieren dürfen. Für Reisende auf dem Weg nach Laos oder auf Rundreise durch den Isaan ist die Schau derzeit der mit Abstand bunteste Zwischenstopp.</p>
+        </article>
+
+        <!-- Artikel 8.5 -->
+        <article class="story">
+          <div class="story-kicker">Kaltfront, Seide &amp; Sportjubel</div>
+          <h3>Gewitter über dem Nordosten, feinste Isaan-Seide auf dem Laufsteg und Futsal-Sieg in Korat</h3>
+          <div class="story-byline">Isaan-Umschau</div>
+          <p>Der Isaan darf heute die Vorhut für Thailands jüngste Kaltfront spielen: Laut Wetterbehörde TMD fegen am 11. Dezember Gewitterschauer und teils stürmische Böen über weite Teile des Nordostens, darunter Loei, Nong Khai, Udon Thani, Sakon Nakhon, Nakhon Phanom, Chaiyaphum und Nakhon Ratchasima. Während die Temperaturen in den Ebenen angenehm auf 19 bis 24 Grad am Morgen sinken, klettert das Thermometer auf den Bergkuppen wie dem Phu Kradueng auf frische 13 bis 18 Grad hinab – bestes Wetter für eine dampfende Schale Tom Saep.</p>
+          <p>Kulturell glänzte die Region diese Woche weit über ihre Grenzen hinaus: Beim von Prinzessin Sirivannavari Nariratana Rajakanya feierlich eröffneten „Silk Festival 2026“ brachten Spitzen-Designer prachtvolle handgewebte Seidenstoffe aus Pak Thong Chai (Korat) und Nong Bua Lam Phu auf den großen Laufsteg. Und auch der Sport sorgte im Nordosten für strahlende Gesichter: In Korat starteten Thailands U16-Futsal-Mädchen mit einem mitreißenden 4:2-Sieg über die Philippinen in die ASEAN-Meisterschaft. Gleichzeitig glänzte Buriram Uniteds Mittelfeldmotor Sebas Moyano in der AFC Champions League Elite mit Spitzenwerten bei eroberten Bällen und gewonnenen Zweikämpfen. Im Isaan stimmt dieser Tage eben die Mischung aus Tradition, Ehrgeiz und kühler Brise.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- IMPRESSUM / FOOTER -->
+    <footer class="impressum">
+      <div>
+        <strong>THAILAND AKTUELL – Digitale Tageszeitung</strong><br>
+        1. Jahrgang • Erstausgabe Nr. 1 • Freitag, 11. Dezember 2026<br>
+        <strong>Chefredakteur &amp; Layout:</strong> Stephan Schmidt<br>
+        Erscheinungsweise: Täglich digital (optimiert für Bildschirm, Druck &amp; PDF-Export)
+      </div>
+      <div>
+        <strong>Redaktioneller Hinweis &amp; Quellenlage:</strong><br>
+        Alle Artikel beruhen auf aktuellen Meldungen der letzten 24 Stunden und laufenden Dezember-Ereignissen aus dem Königreich Thailand (u. a. Bangkok Post, The Nation, Khaosod English, Thaiger, Pattaya Mail, Phuket News, Chiang Mai Citylife, TMD, SET, TAT). Alle Börsen-, Devisen- und Energieangaben ohne Gewähr.
+      </div>
+    </footer>
+
+  </div>
+</body>
+</html>
